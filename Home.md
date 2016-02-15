@@ -3,7 +3,7 @@ Welcome to the reapack-index wiki!
 ## Getting started
 
 Start by opening a command prompt:
-
+G
 - On Windows: Type "cmd.exe" in the start menu and hit the Return key
 - On OS X: Open Terminal.app from the directory /Applications/Utilities/
 
@@ -94,3 +94,7 @@ Removing links:
 reapack-index --link '-http://example.com'
 reapack-index --donation-link '-Link Label'
 ```
+
+## Resources
+
+- [Batch header converter script](https://gist.github.com/cfillion/6d99012e7eb971fdf937)
