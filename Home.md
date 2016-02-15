@@ -85,7 +85,7 @@ reapack-index --link '-http://example.com'
 reapack-index --donation-link '-Link Label'
 ```
 
-Exporting the RTF file to open it with a specialized editor:
+Exporting the embedded RTF file to open it with a specialized editor:
 
 ```sh
 reapack-index --dump-about > about_dumped.rtf
