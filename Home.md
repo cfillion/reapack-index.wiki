@@ -1,0 +1,79 @@
+Welcome to the reapack-index wiki!
+
+## Getting started
+
+Start by opening a command prompt:
+
+- On Windows: Type "cmd.exe" in the start menu and hit the Return key
+- On OS X: Open Terminal.app from the directory /Applications/Utilities/
+
+Then navigate to your repository with the following command:
+
+```sh
+# Mac OS X:
+cd /path/to/your/repository
+
+# Windows:
+cd C:\Path\To\Your\Repository
+```
+
+Good! Let's start by testing your repository to see if it can be indexed as it is:
+
+```sh
+reapack-index --check
+```
+
+If everything goes well, you should see this output with each dot representing a package:
+
+```
+................................................................................
+........
+
+Finished checks for 88 packages with 0 failures
+```
+
+TODO: What to do in case of failures (represented as a `F` instead of a dot)  
+TODO: Recommand running `reapack-index --no-warnings` the first time if the
+repository is big and did not have valid metadata in old commits
+
+## Updating the index
+
+To add new commited packages to the index, run `reapack-index` without arguments:
+
+```sh
+reapack-index
+```
+
+If you made a mistake and wish to **alter a released version**, commit your changes then run:
+
+```sh
+reapack-index --amend
+```
+
+## Filling the about section
+
+ReaPack can display a formatted description of your repository and additional links.  
+This uses the RTF format internally, which can be opened and edited in WYSIWYG software
+like Microsoft Office or Textedit.app). The indexer also supports conversion from many
+other formats (like Markdown) if [Pandoc](http://pandoc.org/) is installed on your computer.
+
+To put your README.md file in the about dialog, run this command:
+
+```sh
+reapack-index --about=README.md
+```
+
+Adding or editing links:
+
+```sh
+reapack-index --link 'http://example.com'
+reapack-index --link 'Link Label=http://example.com/page.html'
+reapack-index --donation-link 'http://example.com'
+```
+
+Removing links:
+
+```sh
+reapack-index --link '-http://example.com'
+reapack-index --donation-link '-Link Label'
+```
