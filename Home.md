@@ -70,6 +70,16 @@ To put your README.md file in the about dialog, run this command:
 reapack-index --about=README.md
 ```
 
+You can export the generated RTF file and open it with a specialized editor:
+
+```sh
+reapack-index --dump-about > about_dumped.rtf
+# open about_dumped.rtf in your favorite editor
+# then after saving your changes, import it back:
+reapack-index --about=about_dumped.rtf
+# you may delete about_dumped.rtf at this point
+```
+
 Adding or editing links:
 
 ```sh
@@ -83,12 +93,4 @@ Removing links:
 ```sh
 reapack-index --link '-http://example.com'
 reapack-index --donation-link '-Link Label'
-```
-
-Exporting the embedded RTF file to open it with a specialized editor:
-
-```sh
-reapack-index --dump-about > about_dumped.rtf
-# open about_dumped.rtf in your favorite editor, then after saving your changes:
-reapack-index --about=about_dumped.rtf
 ```
