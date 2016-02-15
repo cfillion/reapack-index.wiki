@@ -3,7 +3,7 @@ Welcome to the reapack-index wiki!
 ## Getting started
 
 Start by opening a command prompt:
-G
+
 - On Windows: Type "cmd.exe" in the start menu and hit the Return key
 - On OS X: Open Terminal.app from the directory /Applications/Utilities/
 
