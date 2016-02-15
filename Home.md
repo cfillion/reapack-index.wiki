@@ -84,3 +84,11 @@ Removing links:
 reapack-index --link '-http://example.com'
 reapack-index --donation-link '-Link Label'
 ```
+
+Exporting the RTF file to open it with a specialized editor:
+
+```sh
+reapack-index --dump-about > about_dumped.rtf
+# open about_dumped.rtf in your favorite editor, then after saving your changes:
+reapack-index --about=about_dumped.rtf
+```
