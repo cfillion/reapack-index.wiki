@@ -32,9 +32,16 @@ If everything goes well, you should see this output with each dot representing a
 Finished checks for 88 packages with 0 failures
 ```
 
-TODO: What to do in case of failures (represented as a `F` instead of a dot)  
-TODO: Recommand running `reapack-index --no-warnings` the first time if the
-repository is big and did not have valid metadata in old commits
+TODO: What to do in case of failures (represented as a `F` instead of a dot)
+
+Now let's create the index file which will tell ReaPack how it should install your work:
+
+```sh
+reapack-index --no-warnings
+```
+
+The `--no-warnings` option is useful when indexing an existing repository for the first time
+if older commits did not always contain valid ReaPack packages.
 
 ## Updating the index
 
