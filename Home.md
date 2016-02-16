@@ -45,7 +45,7 @@ if older commits did not always contain valid ReaPack packages.
 
 ## Updating the index
 
-To add new commited packages to the index, run `reapack-index` without arguments:
+To add new commited packages to the index, run `reapack-index` without any argument:
 
 ```sh
 reapack-index
