@@ -32,7 +32,7 @@ If everything goes well, you should see this output with each dot representing a
 Finished checks for 88 packages with 0 failures
 ```
 
-**TODO:** What to do in case of failures (represented as a `F` instead of a dot)
+**TODO:** What to do in case of failures (represented by `F` instead dots)
 
 Now let's create the index file which will tell ReaPack how it should install your work:
 
