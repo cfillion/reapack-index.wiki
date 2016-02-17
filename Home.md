@@ -61,7 +61,7 @@ reapack-index --amend
 
 ReaPack can display a formatted description of your repository and additional links.  
 This uses the RTF format internally, which can be opened and edited in WYSIWYG software
-like Microsoft Office or Textedit.app). The indexer also supports conversion from many
+like Microsoft Office or Textedit.app. The indexer also supports conversion from many
 other formats (like Markdown) if [Pandoc](http://pandoc.org/) is installed on your computer.
 
 To put your README.md file in the about dialog, run this command:
