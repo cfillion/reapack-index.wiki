@@ -32,7 +32,7 @@ If everything goes well, you should see this output with each dot representing a
 Finished checks for 88 packages with 0 failures
 ```
 
-**TODO:** What to do in case of failures (represented by `F` instead of dots)
+If you see a different output containg 'F' and errors, skip to the next section.
 
 Now let's create the index file which will tell ReaPack how it should install your work:
 
@@ -42,6 +42,24 @@ reapack-index --no-warnings
 
 The `--no-warnings` option is useful when indexing an existing repository for the first time
 if older commits did not always contain valid ReaPack packages.
+
+## Making packages
+
+A package is a text file, whith the following structure:
+
+```
+Header, with metadata for ReaPack
+Blank Line
+Your code here (for scripts only)
+```
+
+Example of a minimal script package (lua):
+
+```lua
+-- @version 1.0
+
+reaper.ShowMessageBox("Hello World", "Testing", 0)
+```
 
 ## Updating the index
 
