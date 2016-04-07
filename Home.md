@@ -69,7 +69,7 @@ To add new commited packages to the index, run `reapack-index` without any argum
 reapack-index
 ```
 
-If you made a mistake and wish to **alter a released version**, commit your changes then run:
+If you wish to **alter a released version** (eg. to fix a mistake), commit your changes then run:
 
 ```sh
 reapack-index --amend
