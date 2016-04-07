@@ -50,7 +50,7 @@ A package is a text file, whith the following structure:
 ```
 Header, with metadata for ReaPack
 Blank Line
-Your code here (scripts/JSFX)
+Your code here (optional, only for ReaScripts and JSFX)
 ```
 
 Example of a minimal script package (lua):
