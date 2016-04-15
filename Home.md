@@ -45,7 +45,7 @@ if older commits did not always contain valid ReaPack packages.
 
 ## Making packages
 
-A package is a text file in a subdirectory (representing the category shown in ReaPack), whith the following content:
+A package is a text file in a subdirectory (representing the category shown in ReaPack), with the following content:
 
 ```
 Header, with metadata for ReaPack
