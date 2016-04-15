@@ -61,6 +61,8 @@ Example of a minimal script package (lua):
 reaper.ShowMessageBox("Hello World", "Testing", 0)
 ```
 
+The package syntax is detailed in [[Packaging Documentation]].
+
 ## Updating the index
 
 To add new commited packages to the index, run `reapack-index` without any argument:
