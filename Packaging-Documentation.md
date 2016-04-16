@@ -8,6 +8,7 @@ All tags listed here are optional unless explicitely marked as required.
 - `.lua`, `.eel`, `.py`: ReaScripts
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
+- `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
 
 ### Package Tags
 
