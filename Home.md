@@ -56,6 +56,9 @@ Example of a minimal script package (lua):
 
 ```lua
 -- @version 1.0
+-- @author John Doe
+-- @changelog
+--   Initial release
 
 reaper.ShowMessageBox("Hello World", "Testing", 0)
 ```
