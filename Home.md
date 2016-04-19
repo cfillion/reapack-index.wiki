@@ -49,7 +49,7 @@ A package is a text file in a subdirectory (representing the category shown in R
 ```
 Header, with metadata for ReaPack
 Blank Line
-Your code here (optional, only for ReaScripts and JSFX)
+ReaScript/JSFX code here
 ```
 
 Example of a typical lua ReaScript package:
