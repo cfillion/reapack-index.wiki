@@ -1,7 +1,26 @@
 This indexer uses metadata found at the start of the files to generate a
-package database for ReaPack.
+package database for ReaPack. The category column shown in REAPER (eg. MIDI Editor, Envelopes, Items Editing) is extracted from the directory where the package is located. Packages found at the root of the repository are not indexed.
 
-All tags listed here are optional unless explicitely marked as required.
+## File Structure
+
+/Category/Optional Sub Category/Package Name.type
+
+```
+Header with metadata
+Blank Line
+ReaScript/JSFX code here
+```
+
+Example of a typical lua ReaScript package:
+
+```lua
+-- @version 1.0
+-- @author John Doe
+-- @changelog
+--   Initial release
+
+reaper.ShowMessageBox("Hello World", "Write the code here", 0)
+```
 
 ### Package type by extension:
 
@@ -9,6 +28,8 @@ All tags listed here are optional unless explicitely marked as required.
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
+
+## Metadata
 
 ### Package Tags
 
