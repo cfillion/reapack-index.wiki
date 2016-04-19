@@ -32,7 +32,7 @@ If everything goes well, you should see this output with each dot representing a
 Finished checks for 88 packages with 0 failures
 ```
 
-If you see a different output containg 'F' and errors, fix them and commit before continuing. See [Making packages](#making-packages).
+If you see a different output containg 'F' and errors, fix them and commit before continuing. See [[Packaging Documentation]].
 
 Now let's create the index file which will tell ReaPack how it should install your work:
 
@@ -41,29 +41,6 @@ reapack-index --name 'FooBar Scripts'
 ```
 
 All done!
-
-## Making packages
-
-A package is a text file in a subdirectory (representing the category shown in ReaPack), with the following content:
-
-```
-Header, with metadata for ReaPack
-Blank Line
-ReaScript/JSFX code here
-```
-
-Example of a typical lua ReaScript package:
-
-```lua
--- @version 1.0
--- @author John Doe
--- @changelog
---   Initial release
-
-reaper.ShowMessageBox("Hello World", "Write the code here", 0)
-```
-
-The package syntax is detailed in [[Packaging Documentation]].
 
 ## Updating the index
 
