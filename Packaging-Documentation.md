@@ -6,7 +6,7 @@ package database for ReaPack. The category column shown in REAPER (eg. MIDI Edit
 /Category/Optional Sub Category/Package Name.type
 
 ```
-Header with metadata
+Header containing metadata
 Blank Line
 ReaScript/JSFX code here
 ```
