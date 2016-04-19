@@ -86,20 +86,20 @@ This uses the RTF format internally, which can be opened and edited in WYSIWYG s
 like Microsoft Office or Textedit.app. Many other formats (such as Markdown) are supported
 if [Pandoc](http://pandoc.org/) is installed on your computer.
 
-To put your README.md file in the about dialog, run this command:
+To put the content of README.md in the about dialog, run this command:
 
 ```sh
 reapack-index --about=README.md
 ```
 
-You can export the generated RTF file and open it with a specialized editor:
+The generated RTF file can be exported and opened it with a specialized editor:
 
 ```sh
 reapack-index --dump-about > about_dumped.rtf
-# open about_dumped.rtf in your favorite editor
+# open about_dumped.rtf in your favorite editor and make edits
 # then after saving your changes, import it back:
 reapack-index --about=about_dumped.rtf
-# you may delete about_dumped.rtf at this point
+# about_dumped.rtf can be deleted at this point
 ```
 
 Adding or editing links:
