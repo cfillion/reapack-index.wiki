@@ -52,7 +52,7 @@ Blank Line
 Your code here (optional, only for ReaScripts and JSFX)
 ```
 
-Example of a minimal script package (lua):
+Example of a typical lua ReaScript packag:
 
 ```lua
 -- @version 1.0
@@ -60,7 +60,7 @@ Example of a minimal script package (lua):
 -- @changelog
 --   Initial release
 
-reaper.ShowMessageBox("Hello World", "Testing", 0)
+reaper.ShowMessageBox("Hello World", "Your Code Here", 0)
 ```
 
 The package syntax is detailed in [[Packaging Documentation]].
