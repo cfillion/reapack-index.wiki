@@ -37,11 +37,8 @@ If you see a different output containg 'F' and errors, skip to the next section.
 Now let's create the index file which will tell ReaPack how it should install your work:
 
 ```sh
-reapack-index --no-warnings
+reapack-index --name 'FooBar Scripts'
 ```
-
-The `--no-warnings` option is useful when indexing an existing repository for the first time
-if older commits did not always contain valid ReaPack packages.
 
 ## Making packages
 
