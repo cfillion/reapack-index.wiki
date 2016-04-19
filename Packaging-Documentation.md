@@ -15,7 +15,7 @@ All tags listed here are optional unless explicitely marked as required.
 These tags affects an entire package. Changes to any of those tags are
 applied immediately and may affect released versions.
 
-**@noindex**
+#### @noindex
 
 Disable indexing for this file. Set this on included files that
 should not be distributed alone.
@@ -26,9 +26,9 @@ should not be distributed alone.
 NoIndex: true
 ```
 
-**@version** [required]
+#### @version
 
-The current package version.
+The current package version. **This tag is mandatory.**
 Value must contain between one and four groups of digits.
 
 ```
@@ -43,7 +43,7 @@ Version: 0.2015.12.25
 These tags are specific to a single package version. You may still edit them
 after a release by running the indexer with the `--amend` option.
 
-**@author**
+#### @author
 
 ```
 @author cfillion
@@ -51,7 +51,7 @@ after a release by running the indexer with the `--amend` option.
 Author: Christian Fillion
 ```
 
-**@changelog**
+#### @changelog
 
 ```
 @changelog
@@ -68,7 +68,7 @@ Changelog:
  */
 ```
 
-**@provides**
+#### @provides
 
 Add additional files to the package. This is also used to add platform restrictions
 or set a custom download url (by default the download url is based on the "origin"
