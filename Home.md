@@ -32,13 +32,15 @@ If everything goes well, you should see this output with each dot representing a
 Finished checks for 88 packages with 0 failures
 ```
 
-If you see a different output containg 'F' and errors, skip to the next section.
+If you see a different output containg 'F' and errors, fix them and commit before continuing (see [Making packages](#making-packages)).
 
-Now let's create the index file which will tell ReaPack how it should install your work:
+All right? Now let's create the index file which will tell ReaPack how it should install your work:
 
 ```sh
 reapack-index --name 'FooBar Scripts'
 ```
+
+Done!
 
 ## Making packages
 
