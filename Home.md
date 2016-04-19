@@ -60,7 +60,7 @@ Example of a typical lua ReaScript package:
 -- @changelog
 --   Initial release
 
-reaper.ShowMessageBox("Hello World", "Lua Script", 0)
+reaper.ShowMessageBox("Hello World", "Write the code here", 0)
 ```
 
 The package syntax is detailed in [[Packaging Documentation]].
