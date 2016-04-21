@@ -96,17 +96,18 @@ or set a custom download url (by default the download url is based on the "origi
 git remote).  These files will be installed/updated together with the package.
 
 ```
-@provides unicode.dat
-
-Provides:
+@provides
   Images/background.png
   Images/fader_*.png
 
+Provides: [data] unicode.dat
+
 @provides
   [windows] reaper_extension.dll http://mysite.com/download/$version/$path
+  [darwin, jsfx] Ultimate Limiter.jsfx
 ```
 
-List of supported platform strings:
+List of supported platforms:
 - `windows`: All versions of Windows
 - `win32`: Windows 32-bit
 - `win64`: Windows 64-bit
@@ -114,13 +115,18 @@ List of supported platform strings:
 - `darwin32`: OS X 32-bit
 - `darwin64`: OS X 64-bit
 
+List of supported types (overrides the package type):
+- `script`, `lua`, `eel`, `py`
+- `effect`, `jsfx`
+- `extension`, `ext`
+- `data`
+
 The following variables will be interpolated if found in the URL:
 - `$path`: The path of the file relative to the package
 - `$commit`: The hash of the commit being indexed or "master" if unavailable
 - `$version`: The version of the package being indexed
 
-Platform restriction and custom url can be set for the package itself,
-either by using its file name or a dot:
+Settings for the current package itself can be set either by using its file name or a dot:
 
 ```
 -- this is a lua script named `hello_osx.lua`
