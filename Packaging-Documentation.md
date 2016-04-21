@@ -1,5 +1,5 @@
 This indexer uses metadata found at the start of the files to generate a
-package database for ReaPack. The category column shown in REAPER (eg. MIDI Editor, Envelopes, Items Editing) is extracted from the directory where the package is located. Packages found at the root of the repository are not indexed.
+package database for ReaPack. The category column shown in REAPER (eg. MIDI Editor, Envelopes, Items Editing) is extracted from the directory where the package is located. Packages found at the root of the repository are *not* indexed.
 
 ## File Structure
 
