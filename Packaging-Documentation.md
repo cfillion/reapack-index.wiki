@@ -50,7 +50,7 @@ NoIndex: true
 #### @version
 
 The current package version. **This tag is mandatory.**
-Value must contain between one and four groups of digits.
+The value must contain at least one digit. Add letters to create a pre-release.
 
 ```
 @version 1.0
