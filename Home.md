@@ -8,7 +8,7 @@ Welcome to the reapack-index wiki! **reapack-index** is a package indexer for gi
   2. Install [Homebrew](http://brew.sh/)
   3. Run `brew install ruby` to install a newer version of ruby (v2.3+ is needed)
   4. Run `gem install reapack-index --pre`
-- Other Unix systems: Run `gem install reapack-index --pre`.
+- Other Unix systems: Run `gem install reapack-index --pre`
 
 ## Getting started
 
