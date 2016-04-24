@@ -3,7 +3,7 @@ package database for ReaPack. The category column shown in REAPER (eg. MIDI Edit
 
 ## File Structure
 
-/Category/Optional Sub Category/Package Name.type
+/Category/Optional Sub Categories/Package Name.type
 
 ```
 Header with metadata
