@@ -44,7 +44,7 @@ Finished checks for 88 packages with 0 failures
 
 If you see a different output containg 'F' and errors, fix them and recheck before continuing.
 
-Now let's create the index file which will tell ReaPack how it should install your work.
+Now let's create the index file which will tell ReaPack what is available in the repository.
 Commit any modified files in git, then run this command:
 
 ```sh
