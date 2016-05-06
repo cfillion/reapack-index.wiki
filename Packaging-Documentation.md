@@ -122,9 +122,10 @@ List of supported types (overrides the package type):
 - `data`
 
 The following variables will be interpolated if found in the URL:
-- `$path`: The path of the file relative to the package
+- `$path`: The path of the file relative to the repository
 - `$commit`: The hash of the commit being indexed or "master" if unavailable
 - `$version`: The version of the package being indexed
+- `$package`: The package being indexed (path relative to the repository)
 
 Settings for the current package itself can be set either by using its file name or a dot:
 
