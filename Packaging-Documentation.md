@@ -89,6 +89,16 @@ Changelog:
  */
 ```
 
+#### @metapackage
+
+Don't add the package file itself as a source. Enabled by default for data and extension packages.
+
+```
+@metapackage
+
+MetaPackage: true
+```
+
 #### @provides
 
 Add additional files to the package. This is also used to add platform restrictions
