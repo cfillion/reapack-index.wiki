@@ -107,7 +107,7 @@ Provides: [data] unicode.dat
   [darwin, jsfx] Ultimate Limiter.jsfx
 ```
 
-List of supported platforms:
+Supported platforms:
 - `windows`: All versions of Windows
 - `win32`: Windows 32-bit
 - `win64`: Windows 64-bit
@@ -115,11 +115,14 @@ List of supported platforms:
 - `darwin32`: OS X 32-bit
 - `darwin64`: OS X 64-bit
 
-List of supported types (overrides the package type):
+Supported types (overrides the package type):
 - `script`, `lua`, `eel`, `py`
 - `effect`, `jsfx`
 - `extension`, `ext`
 - `data`
+
+Other options:
+- `main`, `nomain`: whether this file should be registered in the Action List
 
 The following variables will be interpolated if found in the URL:
 - `$path`: The path of the file relative to the repository
