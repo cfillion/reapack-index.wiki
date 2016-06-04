@@ -91,7 +91,7 @@ Changelog:
 
 #### @metapackage
 
-Don't add the package file itself as a source (for scripts and effects).
+Whether to add the package file itself as a source. This tag is enabled by default for data packages and extensions.
 
 ```
 @metapackage
