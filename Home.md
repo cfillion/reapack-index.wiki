@@ -1,5 +1,11 @@
 Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://github.com/cfillion/reapack) repositories. This software is intended to be used by repository maintainers and package developers owning a repository.
 
+1. [Installation](#installation)
+2. [Getting started](#getting-started)
+3. [Updating the index](#updating-the-index)
+4. [Filling the about section](#filling-the-about-section)
+5. [Resources](#resources)
+
 ## Installation
 
 - On Windows: Download and run the latest automatic installer from [this page](https://github.com/cfillion/reapack-index/releases/latest)
