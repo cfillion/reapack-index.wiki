@@ -59,6 +59,8 @@ The value must contain at least one digit. Add letters to create a pre-release.
 Version: 0.2015.12.25
 ```
 
+> **Note:** Version numbers are *not* decimal numbers. See [this post](http://forum.cockos.com/showpost.php?p=1707548&postcount=484) for more details.
+
 ### Version Tags
 
 These tags are specific to a single package version. You may still edit them
