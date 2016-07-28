@@ -115,6 +115,6 @@ reapack-index --donation-link '-Link Label'
 
 ## Resources
 
-- [Advanced settings](https://github.com/cfillion/reapack-index#usage)
+- [Advanced usage and settings](https://github.com/cfillion/reapack-index#usage)
 - [.travis.yml for Travis CI](https://gist.github.com/cfillion/72271f1e99ed35017eda)
 - [Batch header converter script](https://gist.github.com/cfillion/6d99012e7eb971fdf937)
