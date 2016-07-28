@@ -59,7 +59,7 @@ Commit any modified files in git, then run this command:
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! See also [[Packaging Documentation]].
+All done! See [[Packaging Documentation]] for the complete instructions on creating packages.
 
 ## Updating the index
 
