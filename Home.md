@@ -17,7 +17,9 @@ Welcome to the reapack-index wiki! **reapack-index** is a package indexer for gi
   3. Run `brew install ruby` to install a newer version of ruby (v2.3+ is required)
   4. Run `brew install cmake pkg-config` to install required build dependencies
   5. Run `gem install reapack-index`
-- Other Unix systems: Install ruby v2.3+ with development headers, cmake and pkg-config then run `gem install reapack-index`
+- Other Unix systems:
+  1. Install ruby v2.3+ with development headers, cmake and pkg-config
+  2. Run `gem install reapack-index`
 
 ## Getting started
 
