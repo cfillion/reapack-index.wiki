@@ -17,7 +17,7 @@ ReaScript/JSFX code here
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
-- `.theme`: REAPER color theme
+- `.theme`: REAPER color theme package
 
 See [[Examples]] for examples of typical packages for all types.
 
