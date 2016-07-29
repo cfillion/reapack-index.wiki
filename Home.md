@@ -1,4 +1,4 @@
-Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://github.com/cfillion/reapack) repositories. This software is intended to be used by repository maintainers and package developers owning a repository.
+Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://reapack.com) repositories. This software is intended to be used by repository maintainers and package developers owning a repository.
 
 #### Summary
 
@@ -60,7 +60,7 @@ Commit any modified files in git then run this command:
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! Your repository should now be ready to be imported into [ReaPack](https://reapack.com) using the **raw** url to the index.xml file.
+All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file.
 
 See [[Packaging Documentation]] for complete instructions on how to creating packages.
 
