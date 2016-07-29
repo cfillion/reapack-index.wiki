@@ -37,7 +37,7 @@ cd /path/to/your/repository
 cd C:\Path\To\Your\Repository
 ```
 
-Good! Let's start by testing your repository to see if it can be indexed as it is:
+Let's start by testing your repository to see if it can be indexed as it is:
 
 ```sh
 reapack-index --check
