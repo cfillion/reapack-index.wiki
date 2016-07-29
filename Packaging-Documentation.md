@@ -11,14 +11,14 @@ Blank Line
 ReaScript/JSFX code here
 ```
 
-See [[Examples]] for examples of common usage for all package types.
-
 ### Package type by extension:
 
 - `.lua`, `.eel`, `.py`: ReaScripts
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
+
+See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
