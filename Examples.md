@@ -1,6 +1,6 @@
 ## ReaScript
 
-File extensions: .lua, .eel, .py
+MIDI Editor/cfillion_File Name.lua
 
 ### Syntax 1
 
@@ -71,7 +71,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ## Effect
 
-File extension: .jsfx
+Utility/File Name.jsfx
 
 ```cpp
 // @version 1.0.5
@@ -94,7 +94,7 @@ desc: Description for REAPER and ReaPack package browser
 
 ## Extension
 
-File extension: .ext
+Extensions/Brain Interface.ext
 
 ```
 @description Name/short description
@@ -112,10 +112,10 @@ File extension: .ext
 
 ## Theme
 
-File extension: .theme
+Mods/Default_4.0 + width.theme
 
 ```
-@description Name/short description
+@description Default v4.0 theme + width knob
 @version 1.0
 @author John Doe
 @links
@@ -128,7 +128,7 @@ File extension: .theme
 
 ## Misc. Data
 
-File extension: .data
+Utility/Chord Names.data
 
 ```
 @description Name/short description
