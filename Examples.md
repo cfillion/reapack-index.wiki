@@ -66,7 +66,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 -- @version 1.0
 -- @provides . [nomain]
 
-function LibraryFunction
+function LibraryFunction()
 end
 ```
 
