@@ -9,7 +9,7 @@
 
 ## ReaScript
 
-MIDI Editor/johndoe_File Name.lua
+MIDI Editor/johndoe_Script Name.lua
 
 ### Syntax 1
 
