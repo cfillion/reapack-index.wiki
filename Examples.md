@@ -47,7 +47,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ### Bundle additional files
 
-Add `@noindex` at the top of Library_File.lua to prevent it from being indexed.
+Add `@noindex` or `NoIndex: true` at the top of Library_File.lua to prevent it from being indexed.
 
 ```lua
 -- @version 1.0
