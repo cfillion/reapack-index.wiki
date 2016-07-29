@@ -8,7 +8,7 @@ package database for ReaPack. The category column shown in REAPER (eg. MIDI Edit
 ```
 Header with metadata
 Blank Line
-ReaScript/JSFX code here
+Code here, if applicable
 ```
 
 ### Package type by extension:
