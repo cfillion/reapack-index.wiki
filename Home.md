@@ -10,16 +10,16 @@ Welcome to the reapack-index wiki! **reapack-index** is a package indexer for gi
 
 ## Installation
 
-- On Windows: Download and run the latest automatic installer from [this page](https://github.com/cfillion/reapack-index/releases/latest)
 - On OS X:
   1. Open Terminal.app from /Applications/Utilities/
   2. Install [Homebrew](http://brew.sh/)
   3. Run `brew install ruby` to install a newer version of Ruby (v2.3+ is required)
   4. Run `brew install cmake pkg-config` to install required build dependencies
   5. Run `gem install reapack-index`
-- Other Unix systems:
+- On Linux or other Unix systems:
   1. Install Ruby v2.3+ with development headers, cmake and pkg-config
   2. Run `gem install reapack-index`
+- On Windows: Download and run the latest automatic installer from [this page](https://github.com/cfillion/reapack-index/releases/latest)
 
 ## Getting started
 
