@@ -1,3 +1,3 @@
-- [[Home]]
-- [[Packaging Documentation]]
-  - [[Examples]]
+- **[[Home]]**
+- **[[Packaging Documentation]]**
+  - **[[Examples]]**
