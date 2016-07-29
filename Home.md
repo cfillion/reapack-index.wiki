@@ -43,13 +43,12 @@ Let's start by testing your repository to see if it can be indexed as it is:
 reapack-index --check
 ```
 
-If everything goes well, you should see this output with each dot representing a package:
+If everything goes well, you should see something similar to this with each dot representing a valid package:
 
 ```
 ................................................................................
-........
 
-Finished checks for 88 packages with 0 failures
+Finished checks for 80 packages with 0 failures
 ```
 
 If you see a different output containg 'F' and errors, fix them and recheck before continuing.
