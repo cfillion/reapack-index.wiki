@@ -1,3 +1,9 @@
+1. [ReaScript](#reascript)
+2. [Effect](#effect)
+3. [Extension](#extension)
+4. [Theme](#theme)
+5. [Misc. Data](#misc-data)
+
 ## ReaScript
 
 MIDI Editor/cfillion_File Name.lua
