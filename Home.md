@@ -78,7 +78,7 @@ If you wish to **alter a released version** (eg. to fix a mistake), commit your 
 reapack-index --amend
 ```
 
-It is also possible to re-index a commit or file that was scanned previously:
+It is also possible to re-index a commit or a file that was scanned previously:
 
 ```sh
 reapack-index --scan 7a4abf8
