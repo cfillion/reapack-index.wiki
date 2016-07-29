@@ -22,7 +22,7 @@ MIDI Editor/johndoe_Script Name.lua
 -- @about
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
---   Initial release
+--   + Initial release
 
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
