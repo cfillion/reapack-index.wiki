@@ -73,7 +73,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ```lua
 -- @version 1.0
--- @provides . [nomain]
+-- @provides [nomain] .
 
 function LibraryFunction()
 end
