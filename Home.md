@@ -66,7 +66,7 @@ See [[Packaging Documentation]] for complete instructions on how to creating pac
 
 ## Updating the index
 
-To add new commited packages to the index, run `reapack-index` without any argument:
+To scan new commits and applies the changes to the index, run `reapack-index` without any argument:
 
 ```sh
 reapack-index
