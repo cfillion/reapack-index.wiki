@@ -86,14 +86,14 @@ end
 Utility/File Name.jsfx
 
 ```cpp
-// @version 1.0.5
-// @author John Doe
-// @about
-//   Longer description and documentation for this package in *markdown*.
-// @changelog
-//   - Added super cool feature XYZ
-//   - Removed unused triggers
+version: 1.0.5
 desc: Description for REAPER and ReaPack package browser
+author: John Doe
+about:
+  Longer description and documentation for this package in *markdown*.
+changelog:
+  - Added super cool feature XYZ
+  - Removed unused triggers
 
 @init
 
