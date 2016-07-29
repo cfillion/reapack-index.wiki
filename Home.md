@@ -78,6 +78,14 @@ If you wish to **alter a released version** (eg. to fix a mistake), commit your 
 reapack-index --amend
 ```
 
+It is also possible to re-index a commit or file that was scanned previously:
+
+```sh
+reapack-index --scan 7a4abf8
+reapack-index --scan 7a4abf8 --amend
+reapack-index --scan 'MIDI Editor/Some File.lua'
+```
+
 ## Filling the about section
 
 ReaPack can display a formatted description of your repository and additional links.  
