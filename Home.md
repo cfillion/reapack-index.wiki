@@ -54,13 +54,15 @@ Finished checks for 80 packages with 0 failures
 If you see a different output containg 'F' and errors, fix them and recheck before continuing.
 
 Now let's create the index file which will tell ReaPack what is available in the repository.
-Commit any modified files in git, then run this command:
+Commit any modified files in git then run this command:
 
 ```sh
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! See [[Packaging Documentation]] for the complete instructions on creating packages.
+All done! Your repository should now be ready to be imported into [ReaPack](https://reapack.com) using the **raw** url to the index.xml file.
+
+See [[Packaging Documentation]] for complete instructions on how to creating packages.
 
 ## Updating the index
 
