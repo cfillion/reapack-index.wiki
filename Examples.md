@@ -1,7 +1,7 @@
 1. [ReaScript](#reascript)
   1. [Bundle additional files](#bundle-additional-files)
   2. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-  3. [Disable listing in the action list](#disable-listing-in-the-action-list)
+  3. [Hide from the action list](#hide-from-the-action-list)
 2. [Effect](#effect)
 3. [Extension](#extension)
 4. [Theme](#theme)
@@ -69,7 +69,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
   [nomain] Library_File.lua
 ```
 
-### Disable listing in the action list
+### Hide from the action list
 
 ```lua
 -- @version 1.0
