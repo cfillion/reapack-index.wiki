@@ -1,7 +1,7 @@
 1. [ReaScript](#reascript)
   1. [Bundle additional files](#bundle-additional-files)
   2. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-  3. [Disable listing in the action list](disable-listing-in-the-action-list)
+  3. [Disable listing in the action list](#disable-listing-in-the-action-list)
 2. [Effect](#effect)
 3. [Extension](#extension)
 4. [Theme](#theme)
