@@ -9,7 +9,7 @@
 
 ## ReaScript
 
-MIDI Editor/cfillion_File Name.lua
+MIDI Editor/johndoe_File Name.lua
 
 ### Syntax 1
 
