@@ -30,8 +30,8 @@ applied immediately and may affect released versions.
 
 #### @noindex
 
-Disable indexing for this file. Set this on included files that
-have a file type normally considered as a package ([see here](#package-type-by-extension)), but should not be distributed alone.
+Disable indexing for this file. Use this in files that
+have a file type that is normally considered as a package ([see here](#package-type-by-extension)) but should not be distributed alone (such as a library ReaScript file).
 
 ```
 @noindex
