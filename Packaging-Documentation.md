@@ -95,9 +95,7 @@ MetaPackage: true
 
 #### @provides
 
-Add additional files to the package. This is also used to add platform restrictions
-or set a custom download url (by default the download url is based on the "origin"
-git remote).  These files will be installed/updated together with the package.
+Manage the files included in the package. Wildcards are supported. Each line can optionally have a download url pattern and a comma-separated list of options.
 
 ```
 @provides
