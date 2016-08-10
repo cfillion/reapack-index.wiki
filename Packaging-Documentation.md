@@ -95,7 +95,7 @@ MetaPackage: true
 
 #### @provides
 
-Manage the files included in the package. Wildcards are supported. Each line can optionally have a download url pattern and a comma-separated list of options.
+Manage the files included in the package. Wildcards are supported. Each line can optionally have a download url pattern and a comma-separated list of options in brackets.
 
 ```
 @provides
