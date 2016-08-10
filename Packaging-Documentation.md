@@ -31,7 +31,7 @@ applied immediately and may affect released versions.
 #### @noindex
 
 Disable indexing for this file. Set this on included files that
-should not be distributed alone.
+have a file type normally considered as a package ([see here](#package-type-by-extension)), but should not be distributed alone.
 
 ```
 @noindex
