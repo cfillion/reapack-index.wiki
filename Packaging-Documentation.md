@@ -68,6 +68,8 @@ Author: Christian Fillion
 
 #### @changelog
 
+Syntax 1 and 2 is changelog for the current version only. Syntax 3 is a special case and can be found anywhere in the file.
+
 ```
 @changelog
   Documented the metadata syntax
