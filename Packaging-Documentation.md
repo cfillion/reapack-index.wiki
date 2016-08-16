@@ -80,7 +80,9 @@ Changelog:
 
 /**
  * Changelog:
- * v1.0 (2015-12-22)
+ * v1.0 (2015-11-28)
+  + Initial Release
+ * v1.1 (2015-12-22)
   + Support Wordpress-like changelog syntax
  */
 ```
