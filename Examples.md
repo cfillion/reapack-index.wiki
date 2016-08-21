@@ -16,7 +16,7 @@ MIDI Editor/johndoe_Script Name.lua
 ### Syntax 1
 
 ```lua
--- @description Short description of what this script does
+-- @description Name/short description
 -- @version 1.0
 -- @author John Doe
 -- @about
@@ -31,7 +31,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ```lua
 --[[
- * ReaScript Name: Short description of what this script does
+ * ReaScript Name: Name/short description
  * Version: 1.0
  * Author: John Doe
  * About:
