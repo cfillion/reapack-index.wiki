@@ -51,7 +51,7 @@ If everything goes well, you should see something similar to this with each dot 
 Finished checks for 80 packages with 0 failures
 ```
 
-If you see a different output containg 'F' and errors, fix them and recheck before continuing.
+If you see a different output containg 'F' and errors, fix them and recheck before continuing (see also [[Packaging Documentation]]).
 
 Now let's create the index file which will tell ReaPack what is available in the repository.
 Commit any modified files in git then run this command:
@@ -60,7 +60,7 @@ Commit any modified files in git then run this command:
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file.
+All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file (if you are hosting your repository on GitHub, it will be something like this: `https://github.com/user/repo/raw/master/index.xml`)
 
 See [[Packaging Documentation]] for complete instructions on how to creating packages.
 
