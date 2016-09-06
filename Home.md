@@ -27,7 +27,7 @@ Start by opening a command prompt:
 - On Windows: Type "cmd.exe" in the start menu and hit the Return key
 - On OS X: Open Terminal.app from the directory /Applications/Utilities/
 
-Then navigate to your repository with the following command:
+Then navigate to the location of your local git repository with the following command:
 
 ```sh
 # Mac OS X:
@@ -60,7 +60,7 @@ Commit any modified files in git then run this command:
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file (typically `https://github.com/USER/REPO/raw/master/index.xml` for repositories hosted on GitHub)
+All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file (typically `https://github.com/USER/REPO/raw/master/index.xml` for repositories hosted on GitHub).
 
 See [[Packaging Documentation]] for complete instructions on how to creating packages.
 
