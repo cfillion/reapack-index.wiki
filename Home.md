@@ -60,7 +60,7 @@ Commit any modified files in git then run this command:
 reapack-index --name 'FooBar Scripts'
 ```
 
-All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file (if you are hosting your repository on GitHub, it will be something like this: `https://github.com/user/repo/raw/master/index.xml`)
+All done! Your repository should now be ready to be imported into [ReaPack](https://github.com/cfillion/reapack/wiki#import) using the **raw** url to the index.xml file (typically `https://github.com/USER/REPO/raw/master/index.xml` for repositories hosted on GitHub)
 
 See [[Packaging Documentation]] for complete instructions on how to creating packages.
 
