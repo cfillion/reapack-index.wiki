@@ -15,7 +15,7 @@ MIDI Editor/johndoe_Script Name.lua
 
 ### Syntax 1
 
-(Note that only @version is required)
+(Note that only `@version` is required)
 
 ```lua
 -- @description Name/short description
