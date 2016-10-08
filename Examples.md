@@ -23,7 +23,6 @@ MIDI Editor/Script Name.lua
 -- @author John Doe
 -- @about
 --   # Your Package Title
---
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
 --   + Initial release
@@ -95,7 +94,6 @@ desc: Display name/short description
 author: John Doe
 about:
   # Your Package Title
-
   Longer description and documentation for this package in *markdown*.
 changelog:
   - Added super cool feature XYZ
@@ -120,7 +118,6 @@ Extensions/Brain Interface.ext
 @author John Doe
 @about
   # Your Package Title
-
   Longer description/documentation for this package in *markdown*.
 @changelog
   - Added super cool feature XYZ
