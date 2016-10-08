@@ -23,7 +23,7 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-All tags listed here are optional except for [`@version`](#version). Both syntaxes `@tag value` and `tag: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
+All tags listed here are optional except for [`@version`](#version). Both supported syntaxes `@tag value` and `tag: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
 
 1. [Package Tags](#package-tags)
 2. [Version Tags](#version-tags)
@@ -45,7 +45,7 @@ applied immediately and may affect released versions.
 
 Specify documentation for this package in markdown format (using the [commonmark spec](http://commonmark.org/)). Added in v1.1.
 
-Online tool to preview how the contents would be rendered: http://try.commonmark.org/.
+Online tool to preview how the contents is be rendered: http://try.commonmark.org/.
 
 ```
 @about
