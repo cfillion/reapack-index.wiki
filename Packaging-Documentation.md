@@ -162,7 +162,7 @@ MetaPackage: true
 
 #### @provides
 
-Manage the files included in the package. Wildcards are supported. Each line can optionally have a download url pattern and a comma-separated list of options in brackets.
+Manage the files included in the package. Wildcards are supported. Each line can optionally have a download url pattern and a space-separated list of options in brackets.
 
 ```
 @provides
@@ -190,8 +190,10 @@ Supported types (overrides the package type):
 - `extension`, `ext`
 - `data`
 
-Other options:
-- `main`, `nomain`: whether this file should be registered in the Action List
+Action List options (only effective on script files):
+- `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name. (Currently only MIDI Editor is detected)
+- `main=comma-separated,list`: Specify in which section(s) the script should be registered in. Possible values are `main` and `midi_editor`. Added in v1.1.
+- `nomain`: Do not add to the Action List
 
 The following variables will be interpolated if found in the URL:
 - `$path`: The path of the file relative to the repository
