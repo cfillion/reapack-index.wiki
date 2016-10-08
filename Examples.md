@@ -22,6 +22,8 @@ MIDI Editor/Script Name.lua
 -- @version 1.0
 -- @author John Doe
 -- @about
+--   # Your Package
+--
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
 --   + Initial release
@@ -92,6 +94,8 @@ version: 1.0.5
 desc: Display name/short description
 author: John Doe
 about:
+  # Your Package
+
   Longer description and documentation for this package in *markdown*.
 changelog:
   - Added super cool feature XYZ
