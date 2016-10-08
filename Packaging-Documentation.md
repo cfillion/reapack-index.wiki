@@ -48,7 +48,7 @@ applied immediately and may affect released versions.
 
 Sets the documentation for this package in markdown format (using the [commonmark spec](http://commonmark.org/)). Added in v1.1.
 
-Online tool to preview how the contents is be rendered: http://try.commonmark.org/.
+Online tool to preview how the contents is rendered: http://try.commonmark.org/.
 
 ```
 @about
