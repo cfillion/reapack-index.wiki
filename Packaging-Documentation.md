@@ -23,10 +23,66 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
+All tags listed here are optional except for [`@version`](#version).
+
 ### Package Tags
 
 These tags affects an entire package. Changes to any of those tags are
 applied immediately and may affect released versions.
+
+- [`@about`](#about)
+- [`@description`](#description)
+- [`@donation`](#donation)
+- [`@link`](#link)
+- [`@noindex`](#noindex)
+- [`@screenshot`](#screenshot)
+- [`@version`](#version)
+
+#### @about
+
+Specify documentation for this package in markdown format (using the [commonmark spec](http://commonmark.org/)). Added in v1.1.
+
+```
+@about
+  # Header Line
+
+  Hello *World*
+  [This is a link](https://google.com)
+
+About:
+  - Bullet list item 1
+  - Bullet list item 2
+```
+
+#### @description
+
+Aliases: `desc`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
+
+Changes the display name of this package. Should be similar to the file name for easy access. Added in v1.1.
+
+```
+@description What your script does
+
+ReaScript Name: What your script does
+```
+
+#### @donation
+
+See [`@link`](#link).
+
+#### @link
+
+Aliases: `links` and `website`
+
+Adds a link to the "Website" button in the about window for your package in ReaPack.
+
+```
+@links
+  Forum Thread http://forum.cockos.com/showthread.php?t=169127
+  GitHub repository https://github.com/cfillion/reapack-index
+
+Link: http://unlabelled/link
+```
 
 #### @noindex
 
@@ -38,6 +94,10 @@ have a file type that is normally considered as a package ([see here](#package-t
 
 NoIndex: true
 ```
+
+#### @screenshot
+
+See [`@link`](#link).
 
 #### @version
 
