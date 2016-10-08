@@ -23,23 +23,26 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-All tags listed here are optional except for [`@version`](#version). Both supported syntaxes `@tag_name value` and `tag name: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
+[`@version`](#version) is the only mandatory tag. Both supported syntaxes `@tag_name value` and `tag name: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
 
 1. [Package Tags](#package-tags)
+  - [`@about`](#about)
+  - [`@description`](#description)
+  - [`@donation`](#donation)
+  - [`@link`](#link)
+  - [`@noindex`](#noindex)
+  - [`@screenshot`](#screenshot)
+  - [`@version`](#version)
 2. [Version Tags](#version-tags)
+  - [`@author`](#author)
+  - [`@changelog`](#changelog)
+  - [`@metapackage`](#metapackage)
+  - [`@provides`](#provides)
 
 ### Package Tags
 
 These tags affects an entire package. Changes to any of those tags are
 applied immediately and may affect released versions.
-
-- [`@about`](#about)
-- [`@description`](#description)
-- [`@donation`](#donation)
-- [`@link`](#link)
-- [`@noindex`](#noindex)
-- [`@screenshot`](#screenshot)
-- [`@version`](#version)
 
 #### @about
 
@@ -128,11 +131,6 @@ Version: 0.2015.12.25
 
 These tags are specific to a single package version. You may still edit them
 after a release by running the indexer with the `--amend` option.
-
-- [`@author`](#author)
-- [`@changelog`](#changelog)
-- [`@metapackage`](#metapackage)
-- [`@provides`](#provides)
 
 #### @author
 
