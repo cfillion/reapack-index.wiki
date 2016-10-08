@@ -1,5 +1,7 @@
 Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://reapack.com) repositories. This software is intended to be used by repository maintainers and package developers owning a repository.
 
+This pages explains how to install and use reapack-index. If you are here to learn how to create packages, read [[Packaging Documentation]] instead.
+
 #### Summary
 
 1. [Installation](#installation)
