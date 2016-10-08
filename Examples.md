@@ -11,14 +11,14 @@
 
 ## ReaScript
 
-MIDI Editor/johndoe_Script Name.lua
+MIDI Editor/Script Name.lua
 
 ### Syntax 1
 
 (Note that only `@version` is required)
 
 ```lua
--- @description Name/short description
+-- @description Display name/short description
 -- @version 1.0
 -- @author John Doe
 -- @about
@@ -33,7 +33,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ```lua
 --[[
- * ReaScript Name: Name/short description
+ * ReaScript Name: Display name/short description
  * Version: 1.0
  * Author: John Doe
  * About:
@@ -85,11 +85,11 @@ end
 
 ## Effect
 
-Utility/File Name.jsfx
+Utility/Effect Name.jsfx
 
 ```cpp
 version: 1.0.5
-desc: Description for REAPER and ReaPack package browser
+desc: Display name/short description
 author: John Doe
 about:
   Longer description and documentation for this package in *markdown*.
@@ -111,7 +111,7 @@ changelog:
 Extensions/Brain Interface.ext
 
 ```
-@description Name/short description
+@description Display name/short description
 @version 1.0.5
 @author John Doe
 @about
@@ -145,7 +145,7 @@ Mods/Default_4.0 + width.theme
 Utility/Chord Names.data
 
 ```
-@description Name/short description
+@description Display name/short description
 @version 1.0.5
 @author John Doe
 @provides Some Directory/*.txt
