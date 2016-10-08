@@ -23,7 +23,7 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-All tags listed here are optional except for [`@version`](#version). Both syntaxes `@tag value` and `tag: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same for each lines.
+All tags listed here are optional except for [`@version`](#version). Both syntaxes `@tag value` and `tag: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
 
 1. [Package Tags](#package-tags)
 2. [Version Tags](#version-tags)
