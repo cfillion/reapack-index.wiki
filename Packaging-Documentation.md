@@ -45,6 +45,8 @@ applied immediately and may affect released versions.
 
 Specify documentation for this package in markdown format (using the [commonmark spec](http://commonmark.org/)). Added in v1.1.
 
+Online tool to preview how the contents would be rendered: http://try.commonmark.org/.
+
 ```
 @about
   # Header Line
@@ -59,9 +61,9 @@ About:
 
 #### @description
 
-Aliases: `desc`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
-
 Changes the display name of this package. Should be similar to the file name for easy access. Added in v1.1.
+
+Aliases: `desc`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
 
 ```
 @description What your script does
@@ -71,13 +73,16 @@ ReaScript Name: What your script does
 
 #### @donation
 
-See [`@link`](#link).
+Sets donation links for your package. See [`@link`](#link) for usage examples. Added in v1.1.
+
+See also: [`@link`](#link) and [`@screenshot`](#screenshot)
 
 #### @link
 
-Aliases: `links` and `website`
+Sets one or more website links. They are displayed in the about window for your package in ReaPack. Added in v1.1.
 
-Adds a link to the "Website" button in the about window for your package in ReaPack.
+Aliases: `links` and `website`
+See also: [`@donation`](#donation) and [`@screenshot`](#screenshot)
 
 ```
 @links
@@ -100,7 +105,10 @@ NoIndex: true
 
 #### @screenshot
 
-See [`@link`](#link).
+Sets one or more screenshot links. See [`@link`](#link) for usage examples. Added in v1.1.
+
+Alias: `screenshots`
+See also: [`@donation`](#donation) and [`@link`](#link)
 
 #### @version
 
@@ -178,7 +186,7 @@ Provides: [data] unicode.dat
 
 @provides
   [windows] reaper_extension.dll http://mysite.com/download/$version/$path
-  [darwin, jsfx] Ultimate Limiter.jsfx
+  [darwin jsfx] Ultimate Limiter.jsfx
 ```
 
 Supported platforms:
