@@ -25,6 +25,9 @@ See [[Examples]] for examples of typical packages for all types.
 
 All tags listed here are optional except for [`@version`](#version).
 
+1. [Package Tags](#package-tags)
+2. [Version Tags](#version-tags)
+
 ### Package Tags
 
 These tags affects an entire package. Changes to any of those tags are
