@@ -189,7 +189,7 @@ Provides: [data] unicode.dat
   [darwin jsfx] Ultimate Limiter.jsfx
 ```
 
-Supported platforms:
+Platform options:
 - `windows`: All versions of Windows
 - `win32`: Windows 32-bit
 - `win64`: Windows 64-bit
@@ -197,13 +197,13 @@ Supported platforms:
 - `darwin32`: OS X 32-bit
 - `darwin64`: OS X 64-bit
 
-Supported types (overrides the package type):
+Type options (overrides the package type):
 - `script`, `lua`, `eel`, `py`
 - `effect`, `jsfx`
 - `extension`, `ext`
 - `data`
 
-Action List options (only effective on script files):
+Action List options (script files only):
 - `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name. (Currently only MIDI Editor is detected)
 - `main=comma-separated,list`: Specify in which section(s) the script should be registered in. Possible values are `main` and `midi_editor`. Added in v1.1.
 - `nomain`: Do not add to the Action List
