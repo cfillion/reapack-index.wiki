@@ -204,9 +204,9 @@ Type options (overrides the package type):
 - `data`
 
 Action List options (script files only):
-- `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name. (Currently only MIDI Editor is detected)
+- `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name (currently only MIDI Editor is detected). This is the default for the package file itself.
 - `main=comma-separated,list`: Sets in which section(s) the script should be registered in. Possible values are `main` and `midi_editor`. Added in v1.1.
-- `nomain`: Do not add to the Action List
+- `nomain`: Do not add to the Action List. This is the default for additional files.
 
 The following variables will be interpolated if found in the URL:
 - `$path`: The path of the file relative to the repository
