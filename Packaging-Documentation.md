@@ -132,7 +132,7 @@ Version: 0.2015.12.25
 ### Version Tags
 
 These tags are specific to the current version of the package (see [`@version`](#version)). By default reapack-index ignores changes to these tags
-after a release unless the current version is modified or [`--amend` option](.#updating-the-index) is used.
+after a release unless the current version is modified or the [`--amend` option](.#updating-the-index) is used.
 
 #### @author
 
