@@ -165,7 +165,7 @@ Changelog:
 
 #### @metapackage
 
-Whether to add the package file itself as a source. This tag is enabled by default for data packages and extensions.
+Whether to add the package file itself as a source. This tag is enabled by default for data packages, themes and extensions.
 
 ```
 @metapackage
