@@ -214,7 +214,7 @@ The following variables will be interpolated if found in the URL:
 - `$version`: The version of the package being indexed
 - `$package`: The package being indexed (path relative to the repository)
 
-Settings for the current package itself can be set either by using its file name or a dot:
+Settings for the current file can be set either by using its file name or a dot:
 
 ```
 -- this is a lua script named `hello_osx.lua`
