@@ -117,7 +117,7 @@ See also: [`@donation`](#donation) and [`@link`](#link)
 
 #### @version
 
-The current package version. **This tag is mandatory.**
+The current version of the package. **This tag is mandatory.**
 The value must contain at least one digit. Add letters to create a pre-release.
 
 ```
@@ -131,7 +131,7 @@ Version: 0.2015.12.25
 
 ### Version Tags
 
-These tags are specific to a single package version. By default reapack-index ignores changes to these tags
+These tags are specific to the current version of the package. By default reapack-index ignores changes to these tags
 after a release unless the [`--amend` option](.#updating-the-index) is used.
 
 #### @author
