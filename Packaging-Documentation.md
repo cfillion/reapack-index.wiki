@@ -131,8 +131,8 @@ Version: 0.2015.12.25
 
 ### Version Tags
 
-These tags are specific to a single package version. You may still edit them
-after a release by running the indexer with the [`--amend` option](.#updating-the-index).
+These tags are specific to a single package version. By default reapack-index ignores changes to these tags
+after a release unless the [`--amend` option](.#updating-the-index) is used.
 
 #### @author
 
