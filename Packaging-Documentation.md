@@ -165,13 +165,15 @@ Changelog:
 
 #### @metapackage
 
-Whether to add the package file itself as a source. This tag is enabled by default for data packages, themes and extensions.
+Whether to add the package file itself as a source. This is enabled by default for data packages, themes and extensions.
 
 ```
 @metapackage
 
 MetaPackage: true
 ```
+
+> **Note:** This tag is evaluated before [`@provides`](#provides). `@metapackage false` is the equivalent of `@provides current_file`.
 
 #### @provides
 
