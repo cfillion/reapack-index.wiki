@@ -217,7 +217,7 @@ The following variables will be interpolated if found in the URL:
 Settings for the current file can be set either by using its file name or a dot:
 
 ```
--- this is a lua script named `hello.lua`
+-- this is in a package file named `hello.lua`
 -- @provides [nomain] hello.lua
 
 -- @provides [nomain] .
