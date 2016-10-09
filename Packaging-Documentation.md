@@ -165,7 +165,7 @@ Changelog:
 
 #### @metapackage
 
-Whether to add the package file itself as a source. This is enabled by default for data packages, themes and extensions.
+Removes the current file from the package's file list. This is enabled by default for data packages, themes and extensions.
 
 ```
 @metapackage
@@ -173,7 +173,7 @@ Whether to add the package file itself as a source. This is enabled by default f
 MetaPackage: true
 ```
 
-> **Note:** This tag is evaluated before [`@provides`](#provides). `@metapackage false` is the equivalent of `@provides current_file`.
+> **Note:** This tag is evaluated before [`@provides`](#provides). `@metapackage false` is the equivalent of doing `@provides current_file`.
 
 #### @provides
 
