@@ -173,7 +173,7 @@ Removes the current file from the package's default file list. This is enabled b
 MetaPackage: true
 ```
 
-> **Note:** This tag is evaluated before [`@provides`](#provides). `@metapackage false` is the equivalent of doing `@provides current_file`.
+> **Note:** `@metapackage false` (the default value for scripts/jsfx) implicitly adds the current file to the file list even if omitted from the [`@provides`](#provides) tag.
 
 #### @provides
 
