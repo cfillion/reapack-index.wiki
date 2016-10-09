@@ -165,7 +165,7 @@ Changelog:
 
 #### @metapackage
 
-Removes the current file from the package's file list. This is enabled by default for data packages, themes and extensions.
+Removes the current file from the package's default file list. This is enabled by default for data packages, themes and extensions.
 
 ```
 @metapackage
