@@ -58,6 +58,7 @@ Add `@noindex` or `NoIndex: true` at the top of Library_File.lua to prevent it f
 -- @version 1.0
 -- @provides
 --   Library_File.lua
+--   [main] User_Callable_File.lua
 --   Folder/*.png
 
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
@@ -65,13 +66,13 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ### Multiple user-callable scripts
 
+This will create a package containing two files without including itself (because of `@metapackage`):
 ```
 @metapackage
 @version 1.0
 @provides
   [main] User_Callable_File1.lua
   [main] User_Callable_File2.lua
-  [nomain] Library_File.lua
 ```
 
 ### Hide from the action list
