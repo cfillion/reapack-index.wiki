@@ -5,11 +5,7 @@ package database for ReaPack.
 
 /Category/Optional Sub Categories/Package Name.type
 
-```
-Header with metadata
-Blank Line
-Code here, if applicable
-```
+All packages are plain-text files with a metadata header at the top. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
 
 > **Note:** Packages found at the root of the repository are *not* indexed.
 
