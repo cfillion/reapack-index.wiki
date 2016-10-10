@@ -58,8 +58,8 @@ Add `@noindex` or `NoIndex: true` at the top of Library_File.lua to prevent it f
 -- @version 1.0
 -- @provides
 --   Library_File.lua
---   [main] User_Callable_File.lua
 --   A Sub Directory/*.png
+--   [main] User_Callable_File.lua
 
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
