@@ -1,9 +1,7 @@
 This indexer uses metadata found at the start of the files to generate a
 package database for ReaPack.
 
-## File Structure
-
-/Category/Optional Sub Categories/Package Name.type
+## Package Files
 
 All packages are plain-text files with a metadata header at the top. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
 
