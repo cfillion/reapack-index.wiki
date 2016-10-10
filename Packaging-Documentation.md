@@ -155,7 +155,7 @@ Changelog:
   Added an alternate syntax for metadata tags
 ```
 
-A third, special syntax of this tag is supported that can exceptionally be located anywhere in the file:
+A special syntax of this tag is supported that can exceptionally be located anywhere in the file:
 
 ```
 /**
