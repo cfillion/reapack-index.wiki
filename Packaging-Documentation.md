@@ -144,7 +144,7 @@ Author: Christian Fillion
 
 #### @changelog
 
-Syntax 1 and 2 sets the changelog for the current version. Syntax 3 is a special case that can be located anywhere in the file.
+Sets the changelog for the current version.
 
 ```
 @changelog
@@ -153,7 +153,11 @@ Syntax 1 and 2 sets the changelog for the current version. Syntax 3 is a special
 
 Changelog:
   Added an alternate syntax for metadata tags
+```
 
+A third, special syntax of this tag is supported that can exceptionally be located anywhere in the file:
+
+```
 /**
  * Changelog:
  * v1.0 (2015-11-28)
