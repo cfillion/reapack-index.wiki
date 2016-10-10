@@ -19,7 +19,7 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-[`@version`](#version) is the only mandatory tag. Both supported syntaxes `@tag_name value` and `tag name: value` are equivalent. Tag names are not case sensitive. Indentation and decoration format (eg. comment syntax) must remain the same in each line of a multiline value.
+[`@version`](#version) is the only mandatory tag. Both supported syntaxes `@tag_name value` and `tag name: value` are equivalent. Tag names are not case sensitive. Each lines of a multi-line value must be consistently indented with spaces or tabs and decorated (comment syntax) the same way.
 
 1. [Package Tags](#package-tags)
   - [`@about`](#about)
