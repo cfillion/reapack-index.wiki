@@ -144,7 +144,7 @@ Author: Christian Fillion
 
 #### @changelog
 
-Syntax 1 and 2 is changelog for the current version only. Syntax 3 is a special case and can be found anywhere in the file.
+Syntax 1 and 2 sets the changelog for the current version. Syntax 3 is a special case that can be located anywhere in the file.
 
 ```
 @changelog
