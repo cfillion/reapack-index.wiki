@@ -131,7 +131,7 @@ Version: 0.2015.12.25
 
 ### Version Tags
 
-These tags are specific to the current version of the package (see [`@version`](#version)). If you are running your own repository, not that by default reapack-index ignores changes to these tags
+These tags are specific to the current version of the package (see [`@version`](#version)). If you are running your own repository, note that by default reapack-index ignores changes to these tags
 after a release unless the current version is modified or the [`--amend` option](.#updating-the-index) is used.
 
 #### @author
