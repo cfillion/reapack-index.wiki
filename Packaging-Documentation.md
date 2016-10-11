@@ -19,7 +19,7 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-Two equivalent syntaxes are supported: `@tag_name value` and `tag name: value`. The tag names are *not* case sensitive. There cannot be empty lines between tags. The value of some tags can span over multiple lines if the subsequent lines are consistently indented with spaces or tabs and, if needed, decorated with the same langage-specific comment syntax.
+Two equivalent syntaxes are supported: `@tag_name value` and `tag name: value`. The tag names are *not* case sensitive. There cannot be empty lines between tags. The value of some tags can span over multiple lines if the subsequent lines are consistently indented with at least one space or tab character and, if needed, decorated with the same langage-specific comment syntax.
 
 [`@version`](#version) is the only mandatory tag.
 
