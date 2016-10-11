@@ -3,7 +3,7 @@ package database for ReaPack.
 
 ## File Structure
 
-All packages are plain-text files with a metadata header at the top with no empty lines between tags. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
+All packages are plain-text files with a [metadata header](#metadata) at the top. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
 
 Package files must be in at least one subdirectory (the path is translated into the package's category). Package files at the root of the repository are *not* indexed.
 
@@ -19,7 +19,9 @@ See [[Examples]] for examples of typical packages for all types.
 
 ## Metadata
 
-[`@version`](#version) is the only mandatory tag. Both supported syntaxes `@tag_name value` and `tag name: value` are equivalent. Tag names are not case sensitive. Each lines of a multi-line value must be consistently indented with spaces or tabs and decorated (comment syntax) the same way.
+Two equivalent syntaxes are supported: `@tag_name value` and `tag name: value`. The tag names are not case sensitive. There cannot be empty lines between tags. The value of some tags can span over multiple lines if the subsequent lines are consistently indented with spaces or tabs and, if needed, decorated with the same langage-specific comment syntax.
+
+[`@version`](#version) is the only mandatory tag.
 
 1. [Package Tags](#package-tags)
   - [`@about`](#about)
