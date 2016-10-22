@@ -130,10 +130,10 @@ Extensions/Brain Interface.ext
 
 ## Theme
 
-Mods/Default_4.0 + width.theme
+Category/author_Theme Name.theme
 
 ```
-@description Default v4.0 theme + width knob
+@description Theme Name
 @version 1.0
 @author John Doe
 @links
@@ -141,7 +141,7 @@ Mods/Default_4.0 + width.theme
 @screenshots
   Arrange Window https://i.imgur.com/niDeNll.png
   MIDI Editor https://i.imgur.com/cixprJ7.png
-@provides Default_4.0_width.ReaperThemeZip http://stash.reaper.fm/27310/$path
+@provides ThemeFile.ReaperThemeZip http://stash.reaper.fm/12345/$path
 ```
 
 ## Misc. Data
