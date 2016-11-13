@@ -2,7 +2,7 @@ Welcome to the reapack-index wiki! **reapack-index** is a package indexer for gi
 
 This page explains how to install reapack-index and create your own repository (index file). To create packages for an existing repository, read [[Packaging Documentation]] instead.
 
-Index files for ReaPack can also be made manually without using this tool. Check out [Index Format](https://github.com/cfillion/reapack/wiki/Index-Format) on ReaPack's wiki.
+Index files for ReaPack can also be made manually without using this tool. Check out [Index Format](https://github.com/cfillion/reapack/wiki/Index-Format) documentation on ReaPack's wiki.
 
 #### Summary
 
