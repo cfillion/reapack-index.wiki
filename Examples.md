@@ -78,7 +78,7 @@ This will create a package containing two files without including itself (becaus
 
 ## Hide from the action list
 
-The dot means the current file.
+The dot means "current file".
 
 ```lua
 -- @version 1.0
