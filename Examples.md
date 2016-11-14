@@ -166,7 +166,7 @@ Category/author_Theme Name.theme
 
 ## Language Pack
 
-Translation/Klingon.ReaperLangPack
+Translations/Klingon.ReaperLangPack
 
 ```ini
 #NAME: LangPack Name
