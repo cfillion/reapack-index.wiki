@@ -66,7 +66,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ## Multiple user-callable scripts
 
-This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment prefix is not required in this case.
+This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
 
 ```lua
 @metapackage
