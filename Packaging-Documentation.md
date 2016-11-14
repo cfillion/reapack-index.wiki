@@ -177,7 +177,7 @@ MetaPackage: true
 
 #### @provides
 
-Manage the files included in the package and their options. Wildcards are supported. Each line can optionally have a download url pattern and a space-separated list of options between brackets.
+Manage the files included in the package and their options. Wildcards are supported. Each line can optionally have a download url pattern, a target file name and a space-separated list of options between brackets.
 
 ```
 @provides
@@ -189,6 +189,7 @@ Provides: [data] unicode.dat
 @provides
   [windows] reaper_extension.dll http://mysite.com/download/$version/$path
   [darwin jsfx] Ultimate Limiter.jsfx
+  Original File.lua > New Directory/Target File.lua
 ```
 
 Platform options:
