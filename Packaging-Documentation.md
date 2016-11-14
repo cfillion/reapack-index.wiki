@@ -64,7 +64,7 @@ About:
 
 Changes the display name of this package. Should be similar to the file name for easy access. Added in v1.1.
 
-Aliases: `desc`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
+Aliases: `desc`, `Name`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
 
 ```
 @description What your script does
