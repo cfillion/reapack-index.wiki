@@ -1,19 +1,17 @@
-1. [ReaScript](#reascript)
-  1. [Syntax 1](#syntax-1)
-  2. [Syntax 2](#syntax-2)
-  3. [Bundle additional files](#bundle-additional-files)
-  4. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-  5. [Hide from the action list](#hide-from-the-action-list)
-2. [Effect](#effect)
-3. [Extension](#extension)
-4. [Theme](#theme)
-5. [Misc. Data](#misc-data)
+1. [Syntax 1](#syntax-1)
+2. [Syntax 2](#syntax-2)
+3. [Bundle additional files](#bundle-additional-files)
+4. [Multiple user-callable scripts](#multiple-user-callable-scripts)
+5. [Hide from the action list](#hide-from-the-action-list)
+6. [Download from internet](#download-from-internet)
+7. [Rename a file](#rename-a-file)
+8. [Effect](#effect)
+9. [Extension](#extension)
+10. [Theme](#theme)
+11. [Language Pack](#language-pack)
+12. [Misc. Data](#misc-data)
 
-## ReaScript
-
-MIDI Editor/Script Name.lua
-
-### Syntax 1
+## Syntax 1
 
 (Note that only `@version` is required)
 
@@ -30,7 +28,9 @@ MIDI Editor/Script Name.lua
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-### Syntax 2
+## Syntax 2
+
+Changelog can also be used as a regular tag in the first block like in [Syntax 1](#syntax-1). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
 
 ```lua
 --[[
@@ -50,7 +50,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-### Bundle additional files
+## Bundle additional files
 
 Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
 
@@ -64,10 +64,11 @@ Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callab
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-### Multiple user-callable scripts
+## Multiple user-callable scripts
 
-This will create a package containing two files without including itself (because of `@metapackage`):
-```
+This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment prefix is not required in this case.
+
+```lua
 @metapackage
 @version 1.0
 @provides
@@ -75,7 +76,7 @@ This will create a package containing two files without including itself (becaus
   [main] User_Callable_File2.lua
 ```
 
-### Hide from the action list
+## Hide from the action list
 
 ```lua
 -- @version 1.0
@@ -83,6 +84,25 @@ This will create a package containing two files without including itself (becaus
 
 function LibraryFunction()
 end
+```
+
+## Download from internet
+
+The dot means the current file.
+
+```lua
+@version 1.0
+@provides . http://alternative/download/url/file1
+@provides logo.png http://alternative/download/url/file2
+```
+
+## Rename a file
+
+This will install "Original.lua" in the repository as "Target/Name.lua".
+
+```lua
+-- @version 1.0
+-- @provides Original.lua > Target/Name.lua
 ```
 
 ## Effect
@@ -142,6 +162,18 @@ Category/author_Theme Name.theme
   Arrange Window https://i.imgur.com/niDeNll.png
   MIDI Editor https://i.imgur.com/cixprJ7.png
 @provides ThemeFile.ReaperThemeZip http://stash.reaper.fm/12345/$path
+```
+
+## Language Pack
+
+```ini
+#NAME: LangPack Name
+#VERSION: 1.0
+#AUTHOR: John Doe
+#CHANGELOG: Fixed a typo
+
+[common]
+DCEF2B4D03DE723C=Name
 ```
 
 ## Misc. Data
