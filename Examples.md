@@ -78,6 +78,8 @@ This will create a package containing two files without including itself (becaus
 
 ## Hide from the action list
 
+The dot means the current file.
+
 ```lua
 -- @version 1.0
 -- @provides [nomain] .
@@ -88,12 +90,10 @@ end
 
 ## Download from internet
 
-The dot means the current file.
-
 ```lua
-@version 1.0
-@provides . http://alternative/download/url/file1
-@provides logo.png http://alternative/download/url/file2
+-- @version 1.0
+-- @provides . http://alternative/download/url/file1
+-- @provides logo.png http://alternative/download/url/file2
 ```
 
 ## Rename a file
