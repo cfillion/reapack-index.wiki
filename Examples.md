@@ -168,9 +168,10 @@ Category/author_Theme Name.theme
 
 ```ini
 #NAME: LangPack Name
-#VERSION: 1.0.1
-#AUTHOR: John Doe
-#CHANGELOG: Fixed a typo
+;Version: 1.0.1
+;Author: John Doe
+;Changelog: Fixed a typo
+;About: Optionally write some text here (or remove this line)
 
 [common]
 DCEF2B4D03DE723C=Name
