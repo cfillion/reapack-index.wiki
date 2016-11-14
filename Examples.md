@@ -90,10 +90,10 @@ end
 
 ## Download from internet
 
-```lua
--- @version 1.0
--- @provides . http://alternative/download/url/file1
--- @provides logo.png http://alternative/download/url/file2
+```
+@version 1.0
+@provides . http://alternative/download/url/file1
+@provides logo.png http://alternative/download/url/file2
 ```
 
 ## Rename a file
