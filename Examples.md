@@ -92,8 +92,8 @@ end
 
 ```
 @version 1.0
-@provides . http://alternative/download/url/file1
-@provides logo.png http://alternative/download/url/file2
+@provides . http://host.com/download/url/for/file1
+@provides logo.png http://host.com/download/url/for/file2
 ```
 
 ## Rename a file
