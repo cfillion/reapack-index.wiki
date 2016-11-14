@@ -166,6 +166,8 @@ Category/author_Theme Name.theme
 
 ## Language Pack
 
+Translation/Klingon.ReaperLangPack
+
 ```ini
 #NAME: LangPack Name
 ;Version: 1.0.1
