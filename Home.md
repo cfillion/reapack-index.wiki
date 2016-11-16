@@ -1,3 +1,5 @@
+> **Note:** Also check out the [ReaTeam repositories](https://github.com/ReaTeam/). These are already configured by default for most ReaPack users and contributing there is way easier than maintaining a repository yourself.
+
 Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://reapack.com) repositories. This software is intended to be used by repository owners and maintainers.
 
 This page explains how to install reapack-index and how to use it to create and update your own repository (index file).
