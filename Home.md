@@ -1,4 +1,4 @@
-> **Note:** If you came here to share your work through ReaPack, check out the various [ReaTeam repositories](https://github.com/ReaTeam/) first. Most of these come pre-configured in ReaPack and contributing there is simpler than maintaining your own repository. Create an Issue or send a pull request to add your content.
+> **Note:** If you came here to share your work through ReaPack, check out the various [ReaTeam repositories](https://github.com/ReaTeam/) first. Most of these come pre-configured in ReaPack and contributing there is simpler than maintaining your own repository. Create an Issue or send a pull request one a ReaTeam repo to get in touch or to add your content directly.
 
 Welcome to the reapack-index wiki! **reapack-index** is a package indexer for git-based [ReaPack](https://reapack.com) repositories. This software is intended to be used by repository owners and maintainers.
 
