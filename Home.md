@@ -5,7 +5,7 @@ Welcome to the reapack-index wiki! **reapack-index** is a package indexer for gi
 This page explains how to install reapack-index and how to use it to create and update your own repository (index file).
 The documentation for the metadata header format is available in [[Packaging Documentation]].
 
-ReaPack repositories are made of a single XML index file describing its contents. See [Index Format](https://github.com/cfillion/reapack/wiki/Index-Format) documentation on ReaPack's wiki to learn more.
+ReaPack repositories are made of a single XML index file describing its contents. See [Index Format](https://github.com/cfillion/reapack/wiki/Index-Format) on ReaPack's wiki to learn more.
 
 #### Summary
 
