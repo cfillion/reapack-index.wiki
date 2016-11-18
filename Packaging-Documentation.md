@@ -5,7 +5,7 @@ package database for ReaPack.
 
 All packages are plain-text files with a [metadata header](#metadata) at the top. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
 
-Package files **must** be in at least one subdirectory (the path is translated into the package's category). Package files at the root of the repository are *not* indexed.
+Package files must be in at least one subdirectory (the path is translated into the package's category). Package files at the root of the repository are *not* indexed.
 
 ### Package type by extension:
 
