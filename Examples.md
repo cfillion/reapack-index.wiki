@@ -155,13 +155,15 @@ Category/author_Theme Name.theme
 ```
 @description Theme Name
 @version 1.0
+@provides ThemeFile.ReaperThemeZip http://stash.reaper.fm/12345/$path
 @author John Doe
 @links
   Forum Thread http://forum.cockos.com/showthread.php?t=175565
 @screenshots
   Arrange Window https://i.imgur.com/niDeNll.png
   MIDI Editor https://i.imgur.com/cixprJ7.png
-@provides ThemeFile.ReaperThemeZip http://stash.reaper.fm/12345/$path
+@about
+  Optionally write a description of your theme or some documentation here.
 ```
 
 ## Language Pack
