@@ -114,7 +114,7 @@ See also: [`@donation`](#donation) and [`@link`](#link)
 #### @version
 
 The current version of the package. **This tag is mandatory.**
-The value must contain at least one digit. Add letters to create a pre-release.
+The value must contain at least one digit. Add letters to create a pre-release. The separator can be any non-alphanumerical character.
 
 ```
 @version 1.0
