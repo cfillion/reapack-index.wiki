@@ -1,15 +1,15 @@
 1. [Syntax 1](#syntax-1)
 2. [Syntax 2](#syntax-2)
-3. [Bundle additional files](#bundle-additional-files)
-4. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-5. [Hide from the action list](#hide-from-the-action-list)
-6. [Download from internet](#download-from-internet)
-7. [Rename a file](#rename-a-file)
-8. [Effect](#effect)
-9. [Extension](#extension)
-10. [Theme](#theme)
-11. [Language Pack](#language-pack)
-12. [Misc. Data](#misc-data)
+3. [JS Effect](#js-effect)
+4. [Extension](#extension)
+5. [Theme](#theme)
+6. [Language Pack](#language-pack)
+7. [Misc. Data](#misc-data)
+8. [Bundle additional files](#bundle-additional-files)
+9. [Multiple user-callable scripts](#multiple-user-callable-scripts)
+10. [Hide from the action list](#hide-from-the-action-list)
+11. [Download from internet](#download-from-internet)
+12. [Rename a file](#rename-a-file)
 
 ## Syntax 1
 
@@ -50,62 +50,7 @@ Changelog can also be used as a regular tag in the first block like in [Syntax 1
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-## Bundle additional files
-
-Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
-
-```lua
--- @version 1.0
--- @provides
---   Library_File.lua
---   A Sub Directory/*.png
---   [main] User_Callable_File.lua
-
-reaper.ShowMessageBox("Hello World", "Script code here", 0)
-```
-
-## Multiple user-callable scripts
-
-This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
-
-```lua
-@metapackage
-@version 1.0
-@provides
-  [main] User_Callable_File1.lua
-  [main] User_Callable_File2.lua
-```
-
-## Hide from the action list
-
-The dot means "current file".
-
-```lua
--- @version 1.0
--- @provides [nomain] .
-
-function LibraryFunction()
-end
-```
-
-## Download from internet
-
-```
-@version 1.0
-@provides . http://host.com/download/url/for/file1
-@provides logo.png http://host.com/download/url/for/file2
-```
-
-## Rename a file
-
-This will install "Original.lua" in the repository as "Target/Name.lua".
-
-```lua
--- @version 1.0
--- @provides Original.lua > Target/Name.lua
-```
-
-## Effect
+## JS Effect
 
 Utility/Effect Name.jsfx
 
@@ -190,4 +135,59 @@ Utility/Chord Names.data
 @version 1.0.5
 @author John Doe
 @provides Some Directory/*.txt
+```
+
+## Bundle additional files
+
+Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
+
+```lua
+-- @version 1.0
+-- @provides
+--   Library_File.lua
+--   A Sub Directory/*.png
+--   [main] User_Callable_File.lua
+
+reaper.ShowMessageBox("Hello World", "Script code here", 0)
+```
+
+## Multiple user-callable scripts
+
+This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
+
+```lua
+@metapackage
+@version 1.0
+@provides
+  [main] User_Callable_File1.lua
+  [main] User_Callable_File2.lua
+```
+
+## Hide from the action list
+
+The dot means "current file".
+
+```lua
+-- @version 1.0
+-- @provides [nomain] .
+
+function LibraryFunction()
+end
+```
+
+## Download from internet
+
+```
+@version 1.0
+@provides . http://host.com/download/url/for/file1
+@provides logo.png http://host.com/download/url/for/file2
+```
+
+## Rename a file
+
+This will install "Original.lua" in the repository as "Target/Name.lua".
+
+```lua
+-- @version 1.0
+-- @provides Original.lua > Target/Name.lua
 ```
