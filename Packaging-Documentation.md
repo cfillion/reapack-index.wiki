@@ -3,7 +3,7 @@ package database for ReaPack.
 
 ## File Structure
 
-All packages are plain-text files with a [metadata header](#metadata) at the top. For scripts and JS effects, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
+All packages are plain-text files with a [metadata header](#metadata) at the top. For scripts, JS effects and language packs, the metadata header must be located above the code and commented in an appropriate way for the programming language used.
 
 Package files must be in at least one subdirectory (the path is translated into the package's category). Package files at the root of the repository are *not* indexed.
 
@@ -14,6 +14,7 @@ Package files must be in at least one subdirectory (the path is translated into 
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
 - `.theme`: REAPER color theme package
+- `.ReaperLangPack`: Language Pack file
 
 See [[Examples]] for examples of typical packages for all types.
 
@@ -205,6 +206,7 @@ Type options (overrides the package type):
 - `effect`, `jsfx`
 - `extension`, `ext`
 - `data`
+- `langpack`
 
 Action List options (script files only):
 - `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name (currently only MIDI Editor is detected). This is the default for the package file itself.
