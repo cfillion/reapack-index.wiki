@@ -13,7 +13,7 @@ Package files must be in at least one subdirectory (the path is translated into 
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
-- `.theme`: REAPER color theme package
+- `.theme`: Color theme package
 - `.ReaperLangPack`: Language Pack file
 
 See [[Examples]] for examples of typical packages for all types.
