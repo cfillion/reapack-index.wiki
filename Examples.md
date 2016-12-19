@@ -129,6 +129,8 @@ DCEF2B4D03DE723C=Name
 
 ## Web Interface
 
+Web Interfaces/My Interface.www
+
 ```
 @description Web Browser Interface Name
 @author YourName
