@@ -15,6 +15,7 @@ Package files must be in at least one subdirectory (the path is translated into 
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
 - `.theme`: Color theme package
 - `.ReaperLangPack`: Language Pack file
+- `.www` Web Browser Interface package
 
 See [[Examples]] for examples of typical packages for all types.
 
@@ -207,6 +208,7 @@ Type options (overrides the package type):
 - `extension`, `ext`
 - `data`
 - `langpack`
+- `webinterface`, `www`
 
 Action List options (script files only):
 - `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name (currently only MIDI Editor is detected). This is the default for the package file itself.
