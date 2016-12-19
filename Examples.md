@@ -4,12 +4,13 @@
 4. [Extension](#extension)
 5. [Theme](#theme)
 6. [Language Pack](#language-pack)
-7. [Misc. Data](#misc-data)
-8. [Bundle additional files](#bundle-additional-files)
-9. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-10. [Hide from the action list](#hide-from-the-action-list)
-11. [Download from internet](#download-from-internet)
-12. [Rename a file](#rename-a-file)
+7. [Web Interface](#web-interface)
+8. [Misc. Data](#misc-data)
+9. [Bundle additional files](#bundle-additional-files)
+10. [Multiple user-callable scripts](#multiple-user-callable-scripts)
+11. [Hide from the action list](#hide-from-the-action-list)
+12. [Download from internet](#download-from-internet)
+13. [Rename a file](#rename-a-file)
 
 ## Syntax 1
 
@@ -124,6 +125,19 @@ Translations/Klingon.ReaperLangPack
 
 [common]
 DCEF2B4D03DE723C=Name
+```
+
+## Web Interface
+
+```
+@description Web Browser Interface Name
+@author YourName
+@version 1.0
+@screenshot https://i.imgur.com/8NOddMK.png
+@about Optionally write some text here (or remove this line)
+@provides
+  my_interface/index.html
+  my_interface/*.{css,js,png}
 ```
 
 ## Misc. Data
