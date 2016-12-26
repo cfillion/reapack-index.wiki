@@ -1,23 +1,22 @@
-**Package Types**
+1. [Package Types](#package-types)
+  1. [Syntax 1](#syntax-1)
+  2. [Syntax 2](#syntax-2)
+  3. [JS Effect](#js-effect)
+  4. [Extension](#extension)
+  5. [Theme](#theme)
+  6. [Language Pack](#language-pack)
+  7. [Web Interface](#web-interface)
+  8. [Misc. Data](#misc-data)
+2. [Snippets](#snippets)
+  1. [Bundle additional files](#bundle-additional-files)
+  2. [Multiple user-callable scripts](#multiple-user-callable-scripts)
+  3. [Hide from the action list](#hide-from-the-action-list)
+  4. [Download from internet](#download-from-internet)
+  5. [Rename a file](#rename-a-file)
 
-1. [Syntax 1](#syntax-1)
-2. [Syntax 2](#syntax-2)
-3. [JS Effect](#js-effect)
-4. [Extension](#extension)
-5. [Theme](#theme)
-6. [Language Pack](#language-pack)
-7. [Web Interface](#web-interface)
-8. [Misc. Data](#misc-data)
+## Package Types
 
-**General examples**
-
-1. [Bundle additional files](#bundle-additional-files)
-2. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-3. [Hide from the action list](#hide-from-the-action-list)
-4. [Download from internet](#download-from-internet)
-5. [Rename a file](#rename-a-file)
-
-## Syntax 1
+### Syntax 1
 
 (Note that only `@version` is required)
 
@@ -34,7 +33,7 @@
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-## Syntax 2
+### Syntax 2
 
 Changelog can also be used as a regular tag in the first block like in [Syntax 1](#syntax-1). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
 
@@ -56,7 +55,7 @@ Changelog can also be used as a regular tag in the first block like in [Syntax 1
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-## JS Effect
+### JS Effect
 
 Utility/Effect Name.jsfx
 
@@ -80,7 +79,7 @@ changelog:
 @sample
 ```
 
-## Extension
+### Extension
 
 Extensions/Brain Interface.ext
 
@@ -99,7 +98,7 @@ Extensions/Brain Interface.ext
    [windows] reaper_braininterface.dll http://example.com/download/$version/$path
 ```
 
-## Theme
+### Theme
 
 Category/author_Theme Name.theme
 
@@ -117,7 +116,7 @@ Category/author_Theme Name.theme
   Optionally write a description of your theme or some documentation here.
 ```
 
-## Language Pack
+### Language Pack
 
 Translations/Klingon.ReaperLangPack
 
@@ -132,7 +131,7 @@ Translations/Klingon.ReaperLangPack
 DCEF2B4D03DE723C=Name
 ```
 
-## Web Interface
+### Web Interface
 
 Web Interfaces/My Interface.www
 
@@ -147,7 +146,7 @@ Web Interfaces/My Interface.www
   my_interface/*.{css,js,png}
 ```
 
-## Misc. Data
+### Misc. Data
 
 Utility/Chord Names.data
 
@@ -158,7 +157,9 @@ Utility/Chord Names.data
 @provides Some Directory/*.txt
 ```
 
-## Bundle additional files
+## Snippets
+
+### Bundle additional files
 
 Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
 
@@ -172,7 +173,7 @@ Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callab
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
 
-## Multiple user-callable scripts
+### Multiple user-callable scripts
 
 This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
 
@@ -184,7 +185,7 @@ This will create a package containing two files without including itself (becaus
   [main] User_Callable_File2.lua
 ```
 
-## Hide from the action list
+### Hide from the action list
 
 The dot means "current file".
 
@@ -196,7 +197,7 @@ function LibraryFunction()
 end
 ```
 
-## Download from internet
+### Download from internet
 
 ```
 @version 1.0
@@ -204,7 +205,7 @@ end
 @provides logo.png http://host.com/download/url/for/file2
 ```
 
-## Rename a file
+### Rename a file
 
 This will install "Original.lua" in the repository as "Target/Name.lua".
 
