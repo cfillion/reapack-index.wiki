@@ -1,3 +1,5 @@
+**Package Types**
+
 1. [Syntax 1](#syntax-1)
 2. [Syntax 2](#syntax-2)
 3. [JS Effect](#js-effect)
@@ -6,11 +8,14 @@
 6. [Language Pack](#language-pack)
 7. [Web Interface](#web-interface)
 8. [Misc. Data](#misc-data)
-9. [Bundle additional files](#bundle-additional-files)
-10. [Multiple user-callable scripts](#multiple-user-callable-scripts)
-11. [Hide from the action list](#hide-from-the-action-list)
-12. [Download from internet](#download-from-internet)
-13. [Rename a file](#rename-a-file)
+
+**General examples**
+
+1. [Bundle additional files](#bundle-additional-files)
+2. [Multiple user-callable scripts](#multiple-user-callable-scripts)
+3. [Hide from the action list](#hide-from-the-action-list)
+4. [Download from internet](#download-from-internet)
+5. [Rename a file](#rename-a-file)
 
 ## Syntax 1
 
