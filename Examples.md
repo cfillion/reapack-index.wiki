@@ -1,6 +1,5 @@
 1. [Package Types](#package-types)
-  1. [Syntax 1](#syntax-1)
-  2. [Syntax 2](#syntax-2)
+  1. [ReaScript](#reascript)
   3. [JS Effect](#js-effect)
   4. [Extension](#extension)
   5. [Theme](#theme)
@@ -13,10 +12,11 @@
   3. [Hide from the action list](#hide-from-the-action-list)
   4. [Download from internet](#download-from-internet)
   5. [Rename a file](#rename-a-file)
+  6. [Alternate syntax](#alternate-syntax)
 
 ## Package Types
 
-### Syntax 1
+### ReaScript
 
 (Note that only `@version` is required)
 
@@ -29,28 +29,6 @@
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
 --   + Initial release
-
-reaper.ShowMessageBox("Hello World", "Script code here", 0)
-```
-
-### Syntax 2
-
-Changelog can also be used as a regular tag in the first block like in [Syntax 1](#syntax-1). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
-
-```lua
---[[
- * ReaScript Name: Display name/short description
- * Version: 1.0
- * Author: John Doe
- * About:
- *   Longer description/documentation for this package in *markdown*.
---]]
-
---[[
- Changelog:
- * v1.0
-    + Initial release
---]]
 
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
@@ -212,4 +190,26 @@ This will install "Original.lua" in the repository as "Target/Name.lua".
 ```lua
 -- @version 1.0
 -- @provides Original.lua > Target/Name.lua
+```
+
+### Alternate syntax
+
+Changelog can also be used as a regular tag in the first block like in [Syntax 1](#syntax-1). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
+
+```lua
+--[[
+ * ReaScript Name: Display name/short description
+ * Version: 1.0
+ * Author: John Doe
+ * About:
+ *   Longer description/documentation for this package in *markdown*.
+--]]
+
+--[[
+ Changelog:
+ * v1.0
+    + Initial release
+--]]
+
+reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
