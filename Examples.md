@@ -12,7 +12,7 @@
   3. [Hide from the action list](#hide-from-the-action-list)
   4. [Download from internet](#download-from-internet)
   5. [Rename a file](#rename-a-file)
-  6. [Alternate syntax](#alternate-syntax)
+  6. [Compatibility syntax](#compatibility-syntax)
 
 ## Package Types
 
@@ -192,7 +192,7 @@ This will install "Original.lua" in the repository as "Target/Name.lua".
 -- @provides Original.lua > Target/Name.lua
 ```
 
-### Alternate syntax
+### Compatibility syntax
 
 Changelog can also be used as a regular tag in the first block like in the [standard syntax](#reascript). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
 
