@@ -69,9 +69,9 @@ Changes the display name of this package. Should be similar to the file name for
 Aliases: `desc`, `Name`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
 
 ```
-@description What your script does
+@description Name of the package
 
-ReaScript Name: What your script does
+ReaScript Name: Name of the package
 ```
 
 #### @donation
