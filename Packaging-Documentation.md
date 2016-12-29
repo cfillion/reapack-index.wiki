@@ -142,7 +142,7 @@ Author: Christian Fillion
 
 #### @changelog
 
-Sets the changelog for the current version.
+Sets the changelog for the current version. The changelogs of previous versions are preserved.
 
 ```
 @changelog
