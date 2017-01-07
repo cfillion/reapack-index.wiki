@@ -179,7 +179,7 @@ MetaPackage: true
 
 #### @provides
 
-Manage the files included in the package and their options. Wildcards are supported. Each line can optionally have a download url pattern, a target file name and a space-separated list of options between brackets.
+Manage the files included in the package and their options. Wildcards ([globbing](https://ruby-doc.org/core-1.9.3/Dir.html#method-c-glob)) are supported. Each line can optionally have a download url pattern, a target file name and a space-separated list of options between brackets.
 
 ```
 @provides
