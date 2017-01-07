@@ -156,8 +156,8 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
 
 ```lua
-@metapackage
 @version 1.0
+@metapackage
 @provides
   [main] User_Callable_File1.lua
   [main] User_Callable_File2.lua
