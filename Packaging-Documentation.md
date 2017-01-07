@@ -198,9 +198,9 @@ Platform options:
 - `windows`: All versions of Windows
 - `win32`: Windows 32-bit
 - `win64`: Windows 64-bit
-- `darwin`: All versions of OS X
-- `darwin32`: OS X 32-bit
-- `darwin64`: OS X 64-bit
+- `darwin`: All versions of macOS
+- `darwin32`: macOS 32-bit
+- `darwin64`: macOS 64-bit
 
 Type options (overrides the package type):
 - `script`, `lua`, `eel`, `py`
