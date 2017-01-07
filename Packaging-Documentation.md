@@ -215,7 +215,7 @@ Action List options (script files only):
 - `main=comma-separated,list`: Sets in which section(s) the script should be registered in. Possible values are `main` and `midi_editor`. Added in v1.1.
 - `nomain`: Do not add to the Action List. This is the default for additional files.
 
-The following variables will be interpolated if found in the URL pattern:
+The following variables are interpolated if found in the URL pattern:
 - `$path`: The path of the file relative to the repository
 - `$commit`: The hash of the commit being indexed or "master" if unavailable
 - `$version`: The version of the package being indexed
