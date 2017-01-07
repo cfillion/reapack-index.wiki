@@ -15,7 +15,7 @@ ReaPack repositories are made of a single XML index file describing its contents
 
 ## Installation
 
-- On OS X:
+- On macOS:
   1. Install [Homebrew](http://brew.sh/) (recommended)
   2. Run `brew install ruby` to install a newer version of Ruby (v2.3+ is required)
   3. Run `brew install cmake pkg-config` to install required build dependencies
@@ -29,13 +29,13 @@ ReaPack repositories are made of a single XML index file describing its contents
 
 Start by opening a command prompt:
 
+- On macOS: Open Terminal.app from the directory /Applications/Utilities/
 - On Windows: Type "cmd.exe" in the start menu and hit the Return key
-- On OS X: Open Terminal.app from the directory /Applications/Utilities/
 
 Then navigate to the location of your local git repository with the following command:
 
 ```sh
-# Mac OS X:
+# macOS:
 cd /path/to/your/repository
 
 # Windows:
