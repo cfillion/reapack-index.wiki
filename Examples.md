@@ -194,7 +194,7 @@ This will install "Original.lua" in the repository as "Target/Name.lua".
 
 ### Compatibility syntax
 
-Changelog can also be used as a regular tag in the first block like in the [standard syntax](#reascript). Note that the stars at the start of each line in the first block is only for esthetic purpose and is not required.
+Changelog can also be used as a regular tag in the first block like in the [standard syntax](#reascript). Note that the stars at the start of each line in the first block are only for esthetic purpose and are not required.
 
 ```lua
 --[[
