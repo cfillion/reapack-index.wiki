@@ -26,18 +26,18 @@ Two equivalent syntaxes are supported: `@tag_name value` and `tag name: value`. 
 [`@version`](#version) is the only mandatory tag.
 
 1. [Package Tags](#package-tags)
-  - [`@about`](#about)
-  - [`@description`](#description)
-  - [`@donation`](#donation)
-  - [`@link`](#link)
-  - [`@noindex`](#noindex)
-  - [`@screenshot`](#screenshot)
-  - [`@version`](#version)
+    - [`@about`](#about)
+    - [`@description`](#description)
+    - [`@donation`](#donation)
+    - [`@link`](#link)
+    - [`@noindex`](#noindex)
+    - [`@screenshot`](#screenshot)
+    - [`@version`](#version)
 2. [Version Tags](#version-tags)
-  - [`@author`](#author)
-  - [`@changelog`](#changelog)
-  - [`@metapackage`](#metapackage)
-  - [`@provides`](#provides)
+    - [`@author`](#author)
+    - [`@changelog`](#changelog)
+    - [`@metapackage`](#metapackage)
+    - [`@provides`](#provides)
 
 ### Package Tags
 
