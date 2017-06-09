@@ -196,7 +196,7 @@ This will install "Original.lua" in the repository as "Target/Name.lua".
 
 ### Multiple Slots
 
-This will install the current file under multiple different filenames at once. `get_action_context` is used to get the current filename and extract the slot number. The `@metapackage` prevents the current file from being installed so that only those created in the `@provides` tag are.
+This will install the current file under multiple different filenames at once. `get_action_context` is used to get the current filename and extract the slot number. The `@metapackage` prevents the current file from being installed as-is so that only those created in the `@provides` tag are.
 
 ```lua
 -- @version 1.0
