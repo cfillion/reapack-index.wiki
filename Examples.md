@@ -196,15 +196,15 @@ This will install "Original.lua" in the repository as "Target/Name.lua".
 
 ### Multiple Slots
 
-This will install the current file under multiple different filenames at once. `get_action_context` is used to get the current filename and extract the slot number.
+This will install the current file under multiple different filenames at once. `get_action_context` is used to get the current filename and extract the slot number. `@metapackage` prevents the current file from getting installed so only those created in the `@provides` tag are.
 
 ```lua
 -- @version 1.0
 -- @metapackage
 -- @provides
---   . > myname_slot 1.lua
---   . > myname_slot 2.lua
---   . > myname_slot 3.lua
+--   [main] . > myname_slot 1.lua
+--   [main] . > myname_slot 2.lua
+--   [main] . > myname_slot 3.lua
 
 local script_name = ({reaper.get_action_context()})[2]:match("([^/\\_]+).lua$")
 local slot = tonumber(name:match("slot (%d+)"))
