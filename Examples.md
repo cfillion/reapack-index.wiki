@@ -200,11 +200,12 @@ This will install the current file under multiple different filenames at once. `
 
 ```lua
 -- @version 1.0
+-- @description Some nice script (3 slots)
 -- @metapackage
 -- @provides
---   [main] . > myname_slot 1.lua
---   [main] . > myname_slot 2.lua
---   [main] . > myname_slot 3.lua
+--   [main] . > myname_Some nice script (slot 1).lua
+--   [main] . > myname_Some nice script (slot 2).lua
+--   [main] . > myname_Some nice script (slot 3).lua
 
 local script_name = ({reaper.get_action_context()})[2]:match("([^/\\_]+).lua$")
 local slot = tonumber(name:match("slot (%d+)"))
