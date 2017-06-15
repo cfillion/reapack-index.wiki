@@ -213,7 +213,7 @@ local script_name = ({reaper.get_action_context()})[2]:match("([^/\\_]+).lua$")
 local slot = tonumber(script_name:match("slot (%d+)"))
 
 reaper.Undo_BeginBlock()
--- code here
+-- code here, using `slot` to determine what to do
 reaper.Undo_EndBlock(script_name, 1)
 ```
 
