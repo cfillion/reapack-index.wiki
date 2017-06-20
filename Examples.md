@@ -19,7 +19,7 @@
 
 ### ReaScript
 
-(Note that only `@version` is required)
+(Note that only [`@version`](https://github.com/cfillion/reapack-index/wiki/Packaging-Documentation#version) is required)
 
 ```lua
 -- @description Display name/short description
@@ -140,7 +140,7 @@ Utility/Chord Names.data
 
 ### Bundle additional files
 
-Add `@noindex` or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
+Add [`@noindex`](https://github.com/cfillion/reapack-index/wiki/Packaging-Documentation#noindex) or `NoIndex: true` at the top of Library_File.lua and User_Callable_File.lua to prevent them from being also indexed.
 
 ```lua
 -- @version 1.0
@@ -154,7 +154,7 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 
 ### Multiple user-callable scripts
 
-This will create a package containing two files without including itself (because of `@metapackage`). Notice the lua comment syntax (`--`) is not required in this case.
+This will create a package containing two files without including itself (because of [`@metapackage`](https://github.com/cfillion/reapack-index/wiki/Packaging-Documentation#metapackage)). Notice the lua comment syntax (`--`) is not required in this case.
 
 ```lua
 @version 1.0
