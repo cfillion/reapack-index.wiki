@@ -91,6 +91,14 @@ reapack-index --scan 7a4abf8 --amend
 reapack-index --scan 'MIDI Editor/Some File.lua'
 ```
 
+## Testing a Package Header
+
+It is possible to see how reapack-index will index a package header even if the change hasn't been commit, and without updating the version number.
+
+```
+ruby -rjson -rmetaheader -e 'puts JSON.pretty_generate(MetaHeader.from_file(ARGV.first.to_s).to_h)' /path/to/your/repository/scriptFile
+```
+
 ## Filling the about section
 
 ReaPack can display a formatted description of your repository and additional links.  
