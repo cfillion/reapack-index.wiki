@@ -10,8 +10,9 @@ ReaPack repositories are made of a single XML index file describing its contents
 1. [Installation](#installation)
 2. [Getting started](#getting-started)
 3. [Updating the index](#updating-the-index)
-4. [Filling the about section](#filling-the-about-section)
-5. [Resources](#resources)
+4. [Testing a package header](#testing-a-package-header)
+5. [Filling the about section](#filling-the-about-section)
+6. [Resources](#resources)
 
 ## Installation
 
@@ -91,7 +92,7 @@ reapack-index --scan 7a4abf8 --amend
 reapack-index --scan 'MIDI Editor/Some File.lua'
 ```
 
-## Testing a Package Header
+## Testing a package header
 
 It is possible to see how reapack-index will index a package header even if the change hasn't been commit, and without updating the version number.
 
