@@ -197,6 +197,7 @@ Provides: [data] unicode.dat
   [windows] reaper_extension.dll http://mysite.com/download/$version/$path
   [darwin jsfx] Ultimate Limiter.jsfx
   Original File.lua > New Directory/Target File.lua
+  File Name.conf > New Directory/
 ```
 
 Platform options:
