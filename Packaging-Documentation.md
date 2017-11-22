@@ -13,9 +13,13 @@ Package files must be in at least one subdirectory (the path is translated into 
 - `.jsfx`: JS effects
 - `.ext`: Native extensions (all included files must be explicitely defined)
 - `.data`: Miscellaneous data (installed in REAPER's "Data" directory)
-- `.theme`: Color theme package
-- `.ReaperLangPack`: Language Pack file
-- `.www` Web Browser Interface package
+- `.theme`: Color themes
+- `.ReaperLangPack`: Language Packs
+- `.www`: Web Interfaces
+- `.ReaperAutoItem`: Automation Items
+- `.RPP`: Project Templates
+- `.RTrackTemplate`: Track Templates
+- `.txt`: MIDI Notes Names
 
 See [[Examples]] for examples of typical packages for all types.
 
