@@ -68,7 +68,7 @@ About:
 
 #### @description
 
-Changes the display name of this package. Should be similar to the file name for easy access. Added in v1.1.
+Changes the display name of this package. Should be similar to the file name for easy access. Please keep the name tidy without author name prefix or the file extension. Use [`@author`](#author) for this purpose instead. This tag was added in v1.1.
 
 Aliases: `desc`, `Name`, `ReaScript Name`, `JSFX Name`, `Theme Name` and `Extension Name`
 
