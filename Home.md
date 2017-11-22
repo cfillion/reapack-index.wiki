@@ -26,7 +26,7 @@ ReaPack repositories are made of a single XML index file describing its contents
   2. Run `gem install reapack-index`
 - On Windows:
   1. Install Ruby 2.4+ through [RubyInstaller for Windows](https://rubyinstaller.org/) (install MSYS2 when prompted)
-  2. Run `gem install reapack-index`
+  2. Run `gem install reapack-index` from a command prompt
 
 ## Getting started
 
