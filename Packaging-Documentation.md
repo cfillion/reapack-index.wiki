@@ -217,6 +217,10 @@ Type options (overrides the package type):
 - `data`
 - `langpack`
 - `webinterface`, `www`
+- `projecttpl`, `rpp`
+- `tracktpl`, `rtracktemplate`
+- `midinotesnames`, `txt`
+- `autoitem`, `reaperautoitem`
 
 Action List options (script files only):
 - `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name (currently only MIDI Editor is detected). This is the default for the package file itself.
