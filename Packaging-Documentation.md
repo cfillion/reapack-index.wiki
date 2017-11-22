@@ -82,6 +82,7 @@ ReaScript Name: Name of the package
 
 Sets donation links for your package. See [`@link`](#link) for usage examples. Added in v1.1.
 
+Aliases: `donate`
 See also: [`@link`](#link) and [`@screenshot`](#screenshot)
 
 #### @link
