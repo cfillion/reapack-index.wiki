@@ -200,12 +200,15 @@ Provides: [data] unicode.dat
 ```
 
 Platform options:
-- `windows`: All versions of Windows
-- `win32`: Windows 32-bit
-- `win64`: Windows 64-bit
 - `darwin`: All versions of macOS
 - `darwin32`: macOS 32-bit
 - `darwin64`: macOS 64-bit
+- `linux`: All versions of Linux
+- `linux32`: Linux 32-bit
+- `linux64`: Linux 64-bit
+- `windows`: All versions of Windows
+- `win32`: Windows 32-bit
+- `win64`: Windows 64-bit
 
 Type options (overrides the package type):
 - `script`, `lua`, `eel`, `py`
