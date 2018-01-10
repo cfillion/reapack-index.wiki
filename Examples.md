@@ -157,11 +157,12 @@ reaper.ShowMessageBox("Hello World", "Script code here", 0)
 This will create a package containing two files without including itself (because of [`@metapackage`](https://github.com/cfillion/reapack-index/wiki/Packaging-Documentation#metapackage)). Notice the lua comment syntax (`--`) is not required in this case.
 
 ```lua
+@description Name of the package
 @version 1.0
 @metapackage
 @provides
-  [main] User_Callable_File1.lua
-  [main] User_Callable_File2.lua
+  [main] User Callable File1.lua
+  [main] User Callable File2.lua
 ```
 
 ### Hide from the action list
@@ -169,6 +170,7 @@ This will create a package containing two files without including itself (becaus
 The dot means "current file".
 
 ```lua
+-- @description Name of the package
 -- @version 1.0
 -- @provides [nomain] .
 
@@ -179,6 +181,7 @@ end
 ### Download from internet
 
 ```
+@description Name of the package
 @version 1.0
 @provides . http://host.com/download/url/for/file1
 @provides logo.png http://host.com/download/url/for/file2
@@ -189,6 +192,7 @@ end
 This will install "Original.lua" in the repository as "Target/Name.lua".
 
 ```lua
+-- @description Name of the package
 -- @version 1.0
 -- @provides Original.lua > Target/Name.lua
 ```
