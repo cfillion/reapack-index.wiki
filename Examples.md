@@ -23,13 +23,15 @@
 
 ```lua
 -- @description Display name/short description
--- @version 1.0
+-- @version 1.0.1
 -- @author John Doe
 -- @about
---   # Your Package Title
+--   # Your Package's Title
+--
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
---   + Initial release
+--   Changed the button label to just "OK"
+--   Fixed a typo in the popup dialog's text
 
 reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
