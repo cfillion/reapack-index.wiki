@@ -27,7 +27,6 @@
 -- @author John Doe
 -- @about
 --   # Your Package's Title
---
 --   Longer description/documentation for this package in *markdown*.
 -- @changelog
 --   Changed the button label to just "OK"
