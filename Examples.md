@@ -13,7 +13,6 @@
     4. [Download from internet](#download-from-internet)
     5. [Rename a file](#rename-a-file)
     6. [Multiple slots](#multiple-slots)
-    7. [Compatibility syntax](#compatibility-syntax)
 
 ## Package Types
 
@@ -220,26 +219,4 @@ local slot = tonumber(script_name:match("slot (%d+)"))
 reaper.Undo_BeginBlock()
 -- code here, using `slot` to determine what to do
 reaper.Undo_EndBlock(script_name, 1)
-```
-
-### Compatibility syntax
-
-Changelog can also be used as a regular tag in the first block like in the [standard syntax](#reascript). Note that the stars at the start of each line in the first block are only for esthetic purpose and are not required.
-
-```lua
---[[
- * ReaScript Name: Display name/short description
- * Version: 1.0
- * Author: John Doe
- * About:
- *   Longer description/documentation for this package in *markdown*.
---]]
-
---[[
- Changelog:
- * v1.0
-    + Initial release
---]]
-
-reaper.ShowMessageBox("Hello World", "Script code here", 0)
 ```
