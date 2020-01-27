@@ -158,18 +158,6 @@ Changelog:
   Added an alternate syntax for metadata tags
 ```
 
-A special syntax of this tag is supported for compatibility with older scripts that can exceptionally be located anywhere in the file:
-
-```
-/**
- * Changelog:
- * v1.0 (2015-11-28)
-  + Initial Release
- * v1.1 (2015-12-22)
-  + Support Wordpress-like changelog syntax
- */
-```
-
 #### @metapackage
 
 Removes the current file from the package's default file list. This is enabled by default for data packages, themes and extensions.
