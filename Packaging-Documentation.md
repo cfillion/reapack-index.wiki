@@ -193,8 +193,10 @@ Platform options:
 - `darwin32`: macOS 32-bit
 - `darwin64`: macOS 64-bit
 - `linux`: All versions of Linux
-- `linux32`: Linux 32-bit
-- `linux64`: Linux 64-bit
+- `linux32`: Linux x86 32-bit
+- `linux64`: Linux x86 64-bit
+- `linux-armv7l`: Linux ARM 32-bit (added in v1.2.3)
+- `linux-aarch64`: Linux ARM 64-bit (added in v1.2.3)
 - `windows`: All versions of Windows
 - `win32`: Windows 32-bit
 - `win64`: Windows 64-bit
