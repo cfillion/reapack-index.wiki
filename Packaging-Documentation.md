@@ -174,6 +174,8 @@ MetaPackage: true
 
 Manage the files included in the package and their options. Wildcards ([globbing](https://ruby-doc.org/core/File.html#method-c-fnmatch)) are supported. Each line can optionally have a download url pattern, a target file name and a space-separated list of options between brackets.
 
+ReaPack packages have exclusive ownership over the files they install. `reapack-index` enforces this exclusivity rule to ensure all packages in the repository may be successfully installed at the same time. Each package must provide a unique set of target file names (actual files on the source repository may overlap).
+
 ```
 @provides
   Images/background.png
