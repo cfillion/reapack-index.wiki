@@ -97,10 +97,10 @@ reapack-index --scan 'MIDI Editor/Some File.lua'
 
 ## Testing a package header
 
-It is possible to see how reapack-index will index a package header even if the change hasn't been committed yet and without updating the version number.
+It is possible to see the output of reapack-index's header parser with this command:
 
 ```
-ruby -rjson -rmetaheader -e 'puts JSON.pretty_generate(MetaHeader.from_file(ARGV.first.to_s).to_h)' /path/to/your/repository/packageFile
+ruby -rmetaheader -e 'pp MetaHeader.parse(ARGF).to_h' /path/to/your/repository/packageFile
 ```
 
 ## Filling the about section
