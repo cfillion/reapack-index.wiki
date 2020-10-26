@@ -100,7 +100,7 @@ reapack-index --scan 'MIDI Editor/Some File.lua'
 It is possible to see the output of reapack-index's header parser with this command:
 
 ```
-ruby -r metaheader -e 'pp MetaHeader.parse(ARGF).to_h' /path/to/your/repository/packageFile
+ruby -r metaheader -r pp -e 'pp MetaHeader.parse(ARGF).to_h' /path/to/your/repository/packageFile
 ```
 
 ## Filling the about section
