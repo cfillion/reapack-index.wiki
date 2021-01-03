@@ -192,8 +192,9 @@ Provides: [data] unicode.dat
 
 Platform options:
 - `darwin`: All versions of macOS
-- `darwin32`: macOS 32-bit
-- `darwin64`: macOS 64-bit
+- `darwin32`: macOS x86 32-bit
+- `darwin64`: macOS x86 64-bit
+- `darwin-arm64`: macOS ARM 64-bit (added in v1.2.3/ReaPack v1.2.3.1)
 - `linux`: All versions of Linux
 - `linux32`: Linux x86 32-bit
 - `linux64`: Linux x86 64-bit
