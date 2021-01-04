@@ -144,4 +144,4 @@ reapack-index --donation-link '-Link Label'
 ## Resources
 
 - [Advanced usage and settings](https://github.com/cfillion/reapack-index#usage)
-- [GitHub Actions workflows](https://gist.github.com/cfillion/72271f1e99ed35017eda)
+- [Repository template with `reapack-index` automation](https://github.com/cfillion/reapack-repository-template)
