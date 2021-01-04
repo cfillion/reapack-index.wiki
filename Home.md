@@ -18,11 +18,11 @@ ReaPack repositories are made of a single XML index file describing its contents
 
 - On macOS:
   1. Install [Homebrew](http://brew.sh/) (recommended)
-  2. Run `brew install ruby` to install a newer version of Ruby (v2.3+ is required)
+  2. Run `brew install ruby` to install a newer version of Ruby (v2.4+ is required)
   3. Run `brew install cmake pkg-config` to install required build dependencies
   4. Run `gem install reapack-index`
 - On Linux or other Unix systems:
-  1. Install Ruby v2.3+ with development headers, cmake and pkg-config
+  1. Install Ruby v2.4+ with development headers, cmake and pkg-config
   2. Run `gem install reapack-index`
 - On Windows:
   1. Install Ruby 2.4+ through [RubyInstaller for Windows](https://rubyinstaller.org/) (install MSYS2 when prompted, option 3)
