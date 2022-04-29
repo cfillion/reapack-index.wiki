@@ -157,6 +157,15 @@ Sets the changelog for the current version. The changelogs of previous versions 
 Changelog:
   Added an alternate syntax for metadata tags
 ```
+Note: there is a deprecated type you may see in some scripts. Please do not use as it may be removed at any time.
+```
+--[[
+ * Changelog:
+ * v0.40 (2020-05-18)
+   + Potential fix for OSX tap thingy
+--]]
+```
+
 
 #### @metapackage
 
