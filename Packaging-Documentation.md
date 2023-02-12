@@ -218,6 +218,7 @@ Type options (overrides the package type):
 - `effect`, `jsfx`
 - `extension`, `ext`
 - `data`
+- `theme`
 - `langpack`
 - `webinterface`, `www`
 - `projecttpl`, `rpp`
