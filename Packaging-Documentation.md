@@ -219,7 +219,7 @@ Type options (overrides the package type):
 - `extension`, `ext`
 - `data`
 - `theme`
-- `langpack`
+- `langpack`, `reaperlangpack`
 - `webinterface`, `www`
 - `projecttpl`, `rpp`
 - `tracktpl`, `rtracktemplate`
