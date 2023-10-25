@@ -127,7 +127,7 @@ The value must contain at least one digit. Add letters to create a pre-release. 
 @version 1.0
 @version 1.2pre3
 
-Version: 0.2015.12.25
+Version: 0.2015-12-25
 ```
 
 > **Note:** ReaPack versions are *not* decimal numbers. See [this post](http://forum.cockos.com/showpost.php?p=1707548&postcount=484) for more details.
