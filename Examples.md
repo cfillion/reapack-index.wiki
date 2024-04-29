@@ -213,8 +213,8 @@ See also [Rename a file](#rename-a-file).
 --   [main] . > myname_Some nice script (slot 2).lua
 --   [main] . > myname_Some nice script (slot 3).lua
 
-local script_name = ({reaper.get_action_context()})[2]:match("([^/\\_]+)%.lua$")
-local slot = tonumber(script_name:match("slot (%d+)"))
+local script_name = select(2, reaper.get_action_context()):match('([^/\\_]+)%.lua$')
+local slot = tonumber(script_name:match('slot (%d+)'))
 
 reaper.Undo_BeginBlock()
 -- code here, using `slot` to determine what to do
