@@ -29,6 +29,8 @@ ReaPack repositories are made of a single XML index file describing its contents
   2. Install [CMake](https://cmake.org/download/) (necessary only to build rugged, the Ruby bindings to libgit2)
   3. Run `gem install reapack-index` from a command prompt
 
+To update reapack-index installed at your machine, run: `gem update reapack-index` from a command prompt. This may take a while.
+
 ## Getting started
 
 Start by opening a command prompt:
