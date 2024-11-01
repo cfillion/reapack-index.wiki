@@ -210,8 +210,9 @@ Platform options:
 - `linux-armv7l`: Linux ARM 32-bit (added in v1.2.3)
 - `linux-aarch64`: Linux ARM 64-bit (added in v1.2.3)
 - `windows`: All versions of Windows
-- `win32`: Windows 32-bit
-- `win64`: Windows 64-bit
+- `win32`: Windows x86 32-bit
+- `win64`: Windows x86 64-bit
+- `windows-arm64ec`: Windows ARM 64-bit Emulation Compatible (added in v1.2.5)
 
 Type options (overrides the package type):
 - `script`, `lua`, `eel`, `py`
