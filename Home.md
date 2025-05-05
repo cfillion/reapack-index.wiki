@@ -29,7 +29,7 @@ ReaPack repositories are made of a single XML index file describing its contents
   2. Install [CMake](https://cmake.org/download/) (necessary only to build rugged, the Ruby bindings to libgit2)
   3. Run `gem install reapack-index` from a command prompt
 
-Optionally install [Pandoc](https://pandoc.org/) to enable the [about section](#filling-the-about-section) functionality.
+Optionally install [Pandoc](https://pandoc.org/) to enable the full [about section](#filling-the-about-section) functionality.
 
 Linux and macOS users may need to add the local Gem binary directory to the PATH environment variable (eg. via .bashrc, .zshrc or equivalent):
 
