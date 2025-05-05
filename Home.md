@@ -19,8 +19,9 @@ ReaPack repositories are made of a single XML index file describing its contents
 - On macOS:
   1. Install [Homebrew](http://brew.sh/) (recommended)
   2. Run `brew install ruby` to install a newer version of Ruby (v2.4+ is required)
-  3. Run `brew install cmake pkg-config` to install required build dependencies
+  3. Run `brew install cmake pkg-config pandoc` to install required build dependencies
   4. Run `gem install reapack-index`
+  5. Run `reapack-index -v` to make sure it exists in your path. If not run `echo 'export PATH="/opt/homebrew/opt/ruby/bin:$PATH"' >> ~/.zprofile && echo "export PATH=\"$(gem env gemdir)/bin:\$PATH\"" >> ~/.zprofile && source ~/.zprofile` (assuming using default macOS shell zsh)
 - On Linux or other Unix systems:
   1. Install Ruby v2.4+ with development headers, cmake, pkg-config and openSSL development package
   2. Run `gem install reapack-index`
