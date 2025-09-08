@@ -20,6 +20,7 @@ Package files must be in at least one subdirectory (the path is translated into 
 - `.RPP`: Project Templates
 - `.RTrackTemplate`: Track Templates
 - `.txt`: MIDI Notes Names
+- `.ReaperKeyMap`: Key Maps
 
 See [[Examples]] for examples of typical packages for all types.
 
@@ -226,10 +227,11 @@ Type options (overrides the package type):
 - `tracktpl`, `rtracktemplate`
 - `midinotesnames`, `txt`
 - `autoitem`, `reaperautoitem`
+- `keymap`, `reaperkeymap`
 
 Action List options (script files only):
 - `main`: Add this file to the Action List and auto-detect the section from the package's top-level directory name (currently only MIDI Editor is detected). This is the default for the package file itself.
-- `main=comma-separated,list`: Set in which section(s) the script should be registered in. Possible values are `main`, `midi_editor`, `midi_inlineeditor`, `midi_eventlisteditor` and `mediaexplorer`.
+- `main=comma-separated,list`: Set in which section(s) the script should be registered in. Possible values are `main`, `midi_editor`, `midi_inlineeditor`, `midi_eventlisteditor`, `mediaexplorer` and `crossfade_editor`.
 - `nomain`: Do not add to the Action List. This is the default for additional files.
 
 The following variables are interpolated if found in the URL pattern:
